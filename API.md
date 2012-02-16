@@ -10,6 +10,11 @@ Draw text, start from point (xpos, ypos).
 
 ## fb (einkfb.c)
 ```lua
-fb:refresh(fxtype, xpos, ypos, width, height)
+fb:refresh(fxtype=0, xpos=0, ypos=0, width=screen_width, height=screen_height)
 ```
 Refresh (update) a given area of the screen, specify by (xpos, ypos, width and height). The screen will remain the unchanged unless you call this function.
+
+**fxtype** can be `0` or `1`. `1` stands for partial refresh while `0` stands for full refresh. Since this function supports default argument, you can do a full screen partial refresh with:
+```lua
+fb:refresh(1)
+```

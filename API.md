@@ -2,6 +2,7 @@
 sorted by modules and files
 
 ## rendertext (rendertext.lua)
+### renderUtf8Text
 ```lua
 renderUtf8Text(buffer, xpos, ypos, face, facehash, text, kerning)
 ```
@@ -9,6 +10,7 @@ Draw text, start from point (xpos, ypos).
 
 
 ## fb (einkfb.c)
+### refresh
 ```lua
 fb:refresh(fxtype=0, xpos=0, ypos=0, width=screen_width, height=screen_height)
 ```
@@ -18,3 +20,11 @@ Refresh (update) a given area of the screen, specify by (xpos, ypos, width and h
 ```lua
 fb:refresh(1)
 ```
+
+
+## bb (blitbuffer.c)
+### paintRect
+```lua
+bb:paintRect(x, y, w, h, c)
+```
+Paint a rectangle that starts from point (`x`,`y`), with `w` as width, `h` as height and fill it with color `c`.

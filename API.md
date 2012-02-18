@@ -1,18 +1,20 @@
 # API
-sorted by modules and files
+sorted by modules and files.
+
+Note: point (xpos, ypos) stands for left-down corner, while point (x, y) stands for left-up corner.
 
 ## rendertext (rendertext.lua)
 ### renderUtf8Text
 ```lua
 renderUtf8Text(buffer, xpos, ypos, face, facehash, text, kerning)
 ```
-Draw text, start from point (xpos, ypos).
+Draw text, start from point (xpos, ypos). Note that (xpos, ypos) points to the left-down corner of the font.
 
 
 ## fb (einkfb.c)
 ### refresh
 ```lua
-fb:refresh(fxtype=0, xpos=0, ypos=0, width=screen_width, height=screen_height)
+fb:refresh(fxtype=0, x=0, y=0, width=screen_width, height=screen_height)
 ```
 Refresh (update) a given area of the screen, specify by (xpos, ypos, width and height). The screen will remain the unchanged unless you call this function.
 

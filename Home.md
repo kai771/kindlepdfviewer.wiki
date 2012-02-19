@@ -1,7 +1,7 @@
 Welcome to the kindlepdfviewer wiki!
 
 ## user documents
-* [[ShortCuts]]
+* [[ShortCuts for pdf reader|ShortCutsForPdfReader]]
 
 
 ## dev documents

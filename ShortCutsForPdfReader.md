@@ -1,4 +1,4 @@
-#ShortCuts for pdfreader
+#ShortCuts for pdf reader
 This page aims to list all the available shortcuts that you can use when reading PDFs.
 
 Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands for page up key.

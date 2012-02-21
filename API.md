@@ -37,4 +37,4 @@ Paint a rectangle that starts from point (`x`,`y`), with `w` as width, `h` as he
 ```lua
 PDFReader:setzoom(page)
 ```
-Render a given page and return a DrawContext, can be used by `pdfpage:draw`.
+Render a given page and return a `DrawContext`, can be used by `pdfpage:draw`.

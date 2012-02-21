@@ -30,3 +30,11 @@ fb:refresh(1)
 bb:paintRect(x, y, w, h, c)
 ```
 Paint a rectangle that starts from point (`x`,`y`), with `w` as width, `h` as height and fill it with color `c`.
+
+
+## PDFReader (pdfreader.lua)
+### setzoom
+```lua
+PDFReader:setzoom(page)
+```
+Render a given page and return a DrawContext, can be used by `pdfpage:draw`.

@@ -3,18 +3,12 @@ sorted by modules and files.
 
 Note: point (xpos, ypos) stands for left-down corner, while point (x, y) stands for left-up corner.
 
-## rendertext (rendertext.lua)
-### renderUtf8Text
-```lua
-renderUtf8Text(buffer, xpos, ypos, face, facehash, text, kerning)
-```
-Draw text, start from point (xpos, ypos). Note that (xpos, ypos) points to the left-down corner of the font.
 
-
-## fb (einkfb.c)
+## einkfb (einkfb.c)
+This module is used to control the eink display.
 ### refresh
 ```lua
-fb:refresh(fxtype=0, x=0, y=0, width=screen_width, height=screen_height)
+einkfb:refresh(fxtype=0, x=0, y=0, width=screen_width, height=screen_height)
 ```
 Refresh (update) a given area of the screen, specify by (xpos, ypos, width and height). The screen will remain the unchanged unless you call this function.
 
@@ -24,12 +18,21 @@ fb:refresh(1)
 ```
 
 
-## bb (blitbuffer.c)
+## blitbuffer (blitbuffer.c)
+This module is used to draw stuff, you need the refresh function in `einkfb` module to reflect the changes.
 ### paintRect
 ```lua
-bb:paintRect(x, y, w, h, c)
+blitbuffer:paintRect(x, y, w, h, c)
 ```
 Paint a rectangle that starts from point (`x`,`y`), with `w` as width, `h` as height and fill it with color `c`.
+
+
+## rendertext (rendertext.lua)
+### renderUtf8Text
+```lua
+renderUtf8Text(buffer, xpos, ypos, face, facehash, text, kerning)
+```
+Draw text, start from point (xpos, ypos). Note that (xpos, ypos) points to the left-down corner of the font.
 
 
 ## PDFReader (pdfreader.lua)

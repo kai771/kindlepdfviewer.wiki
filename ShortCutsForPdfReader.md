@@ -14,24 +14,24 @@ Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands fo
 * zoom to fit content height:
 `↑` + `D`
 
-* zoom to fit content weight:
+* zoom to fit content width:
 `↑` + `S`
 
 * zoom to fit content:
 `↑` + `A`
 
-	min(fit content height, fit content weight)
+	min(fit content height, fit content width)
 
 * zoom to fit page height:
 `D`
 
-* zoom to fit page weight:
+* zoom to fit page width:
 `S`
 
 * zoom to fit page:
 `A`
 
-	min(fit page height, fit page weight)
+	min(fit page height, fit page width)
 
 * zoom in by incrementing 20%:
 `↑` + `>`

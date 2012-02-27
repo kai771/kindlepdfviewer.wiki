@@ -1,7 +1,7 @@
-#ShortCuts for pdf reader
+# ShortCuts for pdf reader
 This page aims to list all the available shortcuts that you can use when reading PDFs.
 
-Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands for page up key.
+Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands for page up key, `+` stands for volumn plus key.
 
 ## Move
 * next page:
@@ -9,7 +9,6 @@ Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands fo
 
 * previous page:
 `<`
-
 
 ## Zoom
 * zoom to fit content height:
@@ -21,6 +20,8 @@ Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands fo
 * zoom to fit content:
 `↑` + `A`
 
+	min(fit content height, fit content weight)
+
 * zoom to fit page height:
 `D`
 
@@ -29,6 +30,8 @@ Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands fo
 
 * zoom to fit page:
 `A`
+
+	min(fit page height, fit page weight)
 
 * zoom in by incrementing 20%:
 `↑` + `>`
@@ -42,6 +45,13 @@ Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands fo
 * zoom out by decrementing 10%:
 `Alt` + `<`
 
+
+## Gamma
+* increase Gamma (darker):
+`+`
+
+* decrease Gamma (dimmer):
+`-`
 
 ## Rotate
 * rotate 10 degrees clockwise:

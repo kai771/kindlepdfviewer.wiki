@@ -51,6 +51,7 @@ When in this mode, you can pan around page using `fiveway` directions.
 For smaller steps in panning press `shift` (half of normal move) or `alt` (fifth of normal move).
 
 If you press `fiveway`, you will enter special mode in which you can move in any direction by whole screen size which is useful for high zoom levels in multi-column pdf layouts. In this mode, you can still move in small steps using `shift` or `alt` to fine-tune your position. Press `shift` and `fiveway` to reset your panning position to top-left.
+Position will be reset to top of page if you press `left` or `right` (you just press `down` to get to bottom of column and then `right` to get to top of next column to the right). Position will be reset to top-left on each page change.
 
 ## Gamma
 * increase Gamma (darker):

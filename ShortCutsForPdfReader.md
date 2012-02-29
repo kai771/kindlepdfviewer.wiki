@@ -33,6 +33,8 @@ Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands fo
 
 	min(fit page height, fit page width)
 
+## Zoom manually
+
 * zoom in by incrementing 20%:
 `↑` + `>`
 
@@ -45,6 +47,10 @@ Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands fo
 * zoom out by decrementing 10%:
 `Alt` + `<`
 
+When in this mode, you can pan around page using `fiveway` directions.
+For smaller steps in panning press `shift` (half of normal move) or `alt` (fifth of normal move).
+
+If you press `fiveway`, you will enter special mode in which you can move in any direction by whole screen size which is useful for high zoom levels in multi-column pdf layouts. In this mode, you can still move in small steps using `shift` or `alt` to fine-tune your position.
 
 ## Gamma
 * increase Gamma (darker):

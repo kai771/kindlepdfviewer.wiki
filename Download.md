@@ -1,4 +1,5 @@
 # Download Page
+This page lists latest builts of kindlepdfviewer. You can also consider it as an unofficial changelog. ;-P
 
 ## Changes to be added in next release 
 

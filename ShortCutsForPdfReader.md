@@ -72,12 +72,6 @@ Position will be reset to top of page if you press `left` or `right` (you just p
 * rotate 10 degrees counterclockwise:
 `J`
 
-## Misc
-* save settings, exits and back to filechooser:
-`Back`
-
-* show table of contents:
-`T`
 
 ## Jump history
 
@@ -85,5 +79,12 @@ Position will be reset to top of page if you press `left` or `right` (you just p
 `B`
 
 * back to last jump
+`Back`
+
+
+## Misc
+* save settings, exits and back to filechooser:
 `Alt`+`Back`
 
+* show table of contents:
+`T`

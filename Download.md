@@ -1,8 +1,17 @@
 # Download Page
 
+## Changes to be added in next release 
+
+* bug fix in toc entry
+* bug fix in shiftmode and altmode recording
+* bug fix in refreshing screen after kpdfviewer exits
+
 ## [kindlepdfviewer-de1725d][de1725d_two_columns]
 
-* add two-column zoom mode, please refer to [this post][de1725d_release_note]. dpavlin also made a [video demo][two_column_demo].
+* add two-column zoom mode, please refer to [this post][de1725d_release_note]. dpavlin also made a [video demo][two_column_demo] ;-)
+* switch BACK and ALT+BACK key binding
+* bug fix in font reseting 
+* add font menu in search result window
 
 
 

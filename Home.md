@@ -1,5 +1,7 @@
 Welcome to the kindlepdfviewer wiki!
 
+You can check out the latest download from the [[Download]] page.
+
 ## user documents
 * [[ShortCuts for pdf reader|ShortCutsForPdfReader]]
 * [[ShortCuts for file browser|ShortCutsForFileBrowser]]

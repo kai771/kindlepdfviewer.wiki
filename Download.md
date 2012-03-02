@@ -1,6 +1,11 @@
 # Download Page
 This page lists latest builts of kindlepdfviewer. You can also consider it as an unofficial changelog. ;-P
 
+## Features under development
+
+* djvu support
+
+
 ## Changes to be included in next release 
 
 * bug fix in toc entry
@@ -8,6 +13,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * bug fix in refreshing screen after kpdfviewer exits
 * bug fix in filesearcher. (search recursively)
 * landscape five up support in two-column mode
+
 
 ## [kindlepdfviewer-de1725d][de1725d_two_columns]
 

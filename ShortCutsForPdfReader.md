@@ -33,6 +33,11 @@ Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands fo
 
 	min(fit page height, fit page width)
 
+* zoom to first column:
+`F`
+
+	this will activate manual zoom described below, use fiveway to navigate down,right or up,left
+
 ## Zoom manually
 
 * zoom in by incrementing 20%:

@@ -78,6 +78,9 @@ Position will be reset to top of page if you press `left` or `right` (you just p
 * show
 `B`
 
+* add current page to jump keeper
+`Shift`+`B`
+
 * back to last jump
 `Back`
 

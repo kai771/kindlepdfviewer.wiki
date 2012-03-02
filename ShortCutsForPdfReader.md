@@ -75,3 +75,15 @@ Position will be reset to top of page if you press `left` or `right` (you just p
 ## Misc
 * save settings, exits and back to filechooser:
 `Back`
+
+* show table of contents:
+`T`
+
+## Jump history
+
+* show
+`B`
+
+* back to last jump
+`Alt`+`Back`
+

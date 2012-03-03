@@ -27,6 +27,10 @@ blitbuffer:paintRect(x, y, w, h, c)
 Paint a rectangle that starts from point (`x`,`y`), with `w` as width, `h` as height and fill it with color `c`.
 
 
+## pdfpage (pdf.c)
+### getSize (getPageSize)
+return page width and height after zoomed.
+
 ## rendertext (rendertext.lua)
 ### renderUtf8Text
 ```lua

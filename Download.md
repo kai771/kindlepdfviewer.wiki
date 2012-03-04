@@ -4,6 +4,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 ## Features under development
 
 * djvu support
+* duokan style fast menu item access
 
 
 ## Changes to be included in next release 
@@ -12,10 +13,10 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 ## [kindlepdfviewer-09c6c10][09c6c10]
 
-* bug fix in toc entry
+* bug fix in toc entry, delete empty boxes at the end of the entry (please fire a bug report if you still find empty boxes in TOC entry)
 * bug fix in shiftmode and altmode recording
 * bug fix in refreshing screen after kpdfviewer exits
-* bug fix in filesearcher. (search recursively)
+* bug fix in filesearcher. (search recursively now)
 * landscape five up support in two-column mode
 
 

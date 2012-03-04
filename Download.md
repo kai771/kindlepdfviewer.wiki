@@ -3,12 +3,12 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 ## Features under development
 
-* djvu support
 * duokan style fast menu item access
 
 
 ## Changes to be included in next release 
 
+* djvu support
 
 
 ## [kindlepdfviewer-09c6c10][09c6c10]

@@ -8,6 +8,10 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 ## Changes to be included in next release 
 
+
+
+## [kindlepdfviewer-09c6c10][09c6c10]
+
 * bug fix in toc entry
 * bug fix in shiftmode and altmode recording
 * bug fix in refreshing screen after kpdfviewer exits
@@ -23,7 +27,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * add font menu in search result window
 
 
-
+[09c6c10]:https://github.com/downloads/houqp/kindlepdfviewer/kindlepdfviewer-09c6c10.zip
 
 [de1725d_two_columns]:https://github.com/downloads/dpavlin/kindlepdfviewer/kindlepdfviewer-de1725d.zip
 [de1725d_release_note]:http://www.mobileread.com/forums/showpost.php?p=1986344&postcount=93

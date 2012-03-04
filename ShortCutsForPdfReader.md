@@ -89,5 +89,8 @@ Position will be reset to top of page if you press `left` or `right` (you just p
 * save settings, exits and back to filechooser:
 `Alt`+`Back`
 
+* exit kpfview and back to native system
+`Home`
+
 * show table of contents:
 `T`

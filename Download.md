@@ -9,6 +9,11 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 ## Changes to be included in next release 
 
 * djvu support
+* human readable and editable settings files
+* new key binds `Home`, used to exit program directly while reading
+* one bug fix in fit-to-content mode
+* two bug fixes in two column mode
+* compile with optimization option, much faster
 
 
 ## [kindlepdfviewer-09c6c10][09c6c10]

@@ -14,6 +14,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * one bug fix in fit-to-content mode
 * two bug fixes in two column mode
 * compile with optimization option, much faster
+* jump history can be restored when you open next time
 
 
 ## [kindlepdfviewer-09c6c10][09c6c10]

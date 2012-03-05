@@ -14,8 +14,8 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * one bug fix in fit-to-content mode
 * two bug fixes in two column mode
 * compile with optimization option, much faster
-* jump history can be restored when you open next time
-* notes support for jump history. notes are auto generated according to the TOC section where the page is in. you can change it to your own by editing the book setting file (the one that generated with your book).
+* jump history can be restored when you open the book next time
+* notes support for jump history. notes are auto generated according to the TOC section where the page is in. you can change it by editing the book setting file (the one that generated in the same directory with your book).
 
 
 ## [kindlepdfviewer-09c6c10][09c6c10]

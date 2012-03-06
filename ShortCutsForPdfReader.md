@@ -10,6 +10,36 @@ Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands fo
 * previous page:
 `<`
 
+* 0% of document (i.e. first page):
+`1`
+
+* 11% of document:
+`2`
+
+* 22% of document:
+`3`
+
+* 33% of document:
+`4`
+
+* 44% of document:
+`5`
+
+* 55% of document:
+`6`
+
+* 66% of document:
+`7`
+
+* 77% of document:
+`8`
+
+* 88% of document:
+`9`
+
+* 100% of document (i.e. last page):
+`0`
+
 ## Zoom
 * zoom to fit content height:
 `↑` + `D`

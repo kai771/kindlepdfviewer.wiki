@@ -45,3 +45,13 @@ Draw text, start from point (xpos, ypos). Note that (xpos, ypos) points to the l
 PDFReader:setzoom(page)
 ```
 Render a given page and return a `DrawContext`, can be used by `pdfpage:draw`.
+
+
+## graphics (graphics.lua)
+### blitbuffer.paintBorder
+```lua
+blitbuffer.paintBorder(bb, x, y, w, h, bw, c)
+```
+Paint a border in a given area, starts from point `(x, y)` as left-upper corner, with `w` width and `h` height. The border width is `bw` and border color is `c`.
+
+`c` can range from 0 to 15 (white to black). 

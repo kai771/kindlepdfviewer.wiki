@@ -23,7 +23,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * "single file mode": if kpdfview called without any file/folder param, open last viewed file;
 * Bug fix in reading Table of Content
 * duokan style menu item shortcuts
-* fast jump by percent, refer to the move section in [Short Cut Guide][shortcut_guide].
+* fast jump by percent, refer to the **move section** in [Short Cut Guide][shortcut_guide].
 
 
 ## [kindlepdfviewer-09c6c10][09c6c10]

@@ -22,7 +22,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
   * show current path on last line;
 * "single file mode": if kpdfview called without any file/folder param, open last viewed file;
 * Bug fix in reading Table of Content
-* duokan style fast menu item access
+* duokan style menu item shortcuts
 
 
 ## [kindlepdfviewer-09c6c10][09c6c10]

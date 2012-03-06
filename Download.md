@@ -23,6 +23,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * "single file mode": if kpdfview called without any file/folder param, open last viewed file;
 * Bug fix in reading Table of Content
 * duokan style menu item shortcuts
+* fast jump by percent, refer to the move section in [Short Cut Guide][shortcut_guide].
 
 
 ## [kindlepdfviewer-09c6c10][09c6c10]
@@ -47,3 +48,5 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 [de1725d_two_columns]:https://github.com/downloads/dpavlin/kindlepdfviewer/kindlepdfviewer-de1725d.zip
 [de1725d_release_note]:http://www.mobileread.com/forums/showpost.php?p=1986344&postcount=93
 [two_column_demo]:http://www.youtube.com/watch?v=moiRFi6Ttp4
+
+[shortcut_guide]:https://github.com/hwhw/kindlepdfviewer/wiki/ShortCutsForPdfReader

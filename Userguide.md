@@ -1,0 +1,18 @@
+# User Guide for kindlepdfviewer
+
+## Settings
+Currently, every settings file can be edited with any text editors, from notepad to Emacs/Vim. Setting files use **Lua** syntax, so remember to add a `,` to every entry.
+
+### Reader settings
+Reader settings are stored in `.reader.kpdfview.lua` under `kindlepdfviewer` folder. kindlepdfviwer supports following setting entries:
+
+* `lastfile`:
+The last file you open. If you run kindlepdfviewer in command line without any arguments, it will open this file.
+
+* `cfont`:
+The font for content display. Now we have 14 built in fonts. For details, please refer to `fontchooser.lua`.
+
+* `pan_overlap_vertical`:
+The overlap you gain when panning vertically. Default is 30.
+
+### Book settings

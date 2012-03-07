@@ -16,3 +16,4 @@ The font for content display. Now we have 14 built in fonts. For details, please
 The overlap you gain when panning vertically. Default is 30.
 
 ### Book settings
+Each opened book will have a setting file called `name_of_the_book.kpdfview.lua`. You can edit these files to change the settings.

@@ -39,12 +39,18 @@ renderUtf8Text(buffer, xpos, ypos, face, facehash, text, kerning)
 Draw text, start from point (xpos, ypos). Note that (xpos, ypos) points to the left-down corner of the font.
 
 
-## PDFReader (pdfreader.lua)
+## UniReader (unireader.lua)
 ### setzoom
 ```lua
-PDFReader:setzoom(page)
+UniReader:setzoom(page)
 ```
 Render a given page and return a `DrawContext`, can be used by `pdfpage:draw`.
+
+### draworcache
+```lua
+UniReader:draworcache(no, zoom, offset_x, offset_y, width, height, gamma, rotate)
+```
+Return the hash of drawn page. The drawn result is saved in `self.cache[hash]`. So you can blit the result to screen with `fb.bb:blitFullFrom(self.cache[hash].bb)`.
 
 
 ## graphics (graphics.lua)

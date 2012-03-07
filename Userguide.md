@@ -3,7 +3,7 @@
 ## Features
 
 ## Settings
-Currently, every settings file can be edited with any text editors, from notepad to Emacs/Vim. Setting files use **Lua** syntax, so remember to add a `,` to every entry.
+Currently, every settings file can be edited with any text editors, from notepad to Emacs/Vim. Setting files use **Lua** syntax, so remember to add a `,` to the end of every entry.
 
 ### Reader settings
 Reader settings are stored in `.reader.kpdfview.lua` under `kindlepdfviewer` folder. kindlepdfviwer supports following setting entries for reader:

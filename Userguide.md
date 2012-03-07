@@ -1,5 +1,7 @@
 # User Guide for kindlepdfviewer
 
+## Features
+
 ## Settings
 Currently, every settings file can be edited with any text editors, from notepad to Emacs/Vim. Setting files use **Lua** syntax, so remember to add a `,` to every entry.
 

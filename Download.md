@@ -27,7 +27,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * duokan style menu item shortcuts
 * fast jump by percent, refer to the **move section** in [Short Cut Guide][shortcut_guide].
 * the behavior for page turn is now consistent with kindle native reader in fit_to_content_width mode. (i.e. do a real page turn until hit page bottom)
-* you can now set vertical pan overlap in `.reader.kpdfview.lua`.
+* you can now change default settings for your reader in `.reader.kpdfview.lua`. refer to **settings section** of [user guide][user_guide].
 
 
 ## [kindlepdfviewer-09c6c10][09c6c10]
@@ -54,3 +54,4 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 [two_column_demo]:http://www.youtube.com/watch?v=moiRFi6Ttp4
 
 [shortcut_guide]:https://github.com/hwhw/kindlepdfviewer/wiki/ShortCutsForPdfReader
+[user_guide]:https://github.com/hwhw/kindlepdfviewer/wiki/Userguide

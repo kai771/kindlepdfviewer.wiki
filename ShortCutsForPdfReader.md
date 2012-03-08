@@ -88,6 +88,23 @@ For smaller steps in panning press `shift` (half of normal move) or `alt` (fifth
 If you press `fiveway`, you will enter special mode in which you can move in any direction by whole screen size which is useful for high zoom levels in multi-column pdf layouts. In this mode, you can still move in small steps using `shift` or `alt` to fine-tune your position. Press `shift` and `fiveway` to reset your panning position to top-left.
 Position will be reset to top of page if you press `left` or `right` (you just press `down` to get to bottom of column and then `right` to get to top of next column to the right). Position will be reset to top-left on each page change.
 
+## Manual cropping using custom bounding boxes
+
+Manual cropping allows you to override document's idea of page bounding box which is used to zoom to content and two-column modes (which is handy if two columns are not on page center)
+
+DJVU documents don't have bounding boxes, so zoom to content modes are same as page modes without specifying custom bbox.
+
+Cropping is defined on odd/even page level and for page on which bounding box is defined. This allows easy default for all pages using odd and even definitions, while allowing custom bounding box for few pages which might differ from rest of document.
+
+* define bounding box using displayed page as template:
+`Z`
+
+* remove custom bbox for current page:
+`↑` + `Z`
+
+* toggle custom bbox on/off:
+`Alt` + `Z`
+
 ## Gamma
 * increase Gamma (darker):
 `+`

@@ -5,6 +5,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 * manual page crop
 * menu in reading mode
+* 90 degree rotation support
 
 ## Changes to be included in next release 
 

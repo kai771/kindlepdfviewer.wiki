@@ -68,6 +68,11 @@ Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands fo
 
 	this will activate manual zoom described below, use fiveway to navigate down,right or up,left
 
+* zoom to first column without margins:
+`↑` + `F`
+
+	useful if you get unneeded white margin on top and left when using just `F`
+
 ## Zoom manually
 
 * zoom in by incrementing 20%:

@@ -4,7 +4,6 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 ## Features under development
 
 * Menu in reading mode
-* 90 degree rotation support
 
 ## Changes to be included in next release 
 
@@ -28,6 +27,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * The behavior for page turn is now consistent with kindle native reader in fit_to_content_width mode. (i.e. do a real page turn until hit page bottom)
 * You can now change default settings for your reader in `.reader.kpdfview.lua`. Refer to **settings section** of [user guide][user_guide].
 * Manual page crop, refer to [Short Cut Guide][shortcut_guide].
+* 90 degree rotation support. `Shift`+`K` and `Shift`+`J`.
 
 
 ## [kindlepdfviewer-09c6c10][09c6c10]

@@ -23,7 +23,7 @@ The maximum memory usage for caching. The larger you set, the more pages will be
 * `cache_max_ttl`:
 The maximum time to live for each cache entry. The larger you set, the more pages will be cached while reading. Default to 20.
 
-#### example:
+#### example for .reader.kpdfview.lua:
 ```lua
 -- we can read Lua syntax here!
 return {

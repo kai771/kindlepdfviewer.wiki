@@ -18,11 +18,22 @@ The font for content display. Now we have 14 built in fonts. For details, please
 The overlap you gain when panning vertically. Default is 30.
 
 * `cache_max_memsize`:
-The maximum memory usage for caching. The larger you set, the more pages will be cached while reading.
+The maximum memory usage for caching. The larger you set, the more pages will be cached while reading. Default to 1024*1024*5 (5mb).
 
 * `cache_max_ttl`:
-The maximum time to live for each cache entry. The larger you set, the more pages will be cached while reading.
+The maximum time to live for each cache entry. The larger you set, the more pages will be cached while reading. Default to 20.
 
+#### example:
+```lua
+-- we can read Lua syntax here!
+return {
+	["cache_max_memsize"] = 5242880,
+	["cache_max_ttl"] = 20,
+	["lastfile"] = "/mnt/us/documents/test.djvu",
+	["cfont"] = "sans",
+	["pan_overlap_vertical"] = 30
+}
+```
 
 ### Book settings
 Each opened book will have a setting file called `name_of_the_book.kpdfview.lua`. You can edit these files to change the settings.

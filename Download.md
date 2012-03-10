@@ -28,6 +28,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * You can now change default settings for your reader in `.reader.kpdfview.lua`. Refer to **settings section** of [user guide][user_guide].
 * Manual page crop, refer to [Short Cut Guide][shortcut_guide].
 * 90 degree rotation support. `Shift`+`K` and `Shift`+`J`.
+* Reading progress bar with Key `Menu`.
 
 
 ## [kindlepdfviewer-09c6c10][09c6c10]

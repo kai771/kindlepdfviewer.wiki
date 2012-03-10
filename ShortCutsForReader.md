@@ -143,6 +143,9 @@ Cropping is defined on odd/even page level and for page on which bounding box is
 
 
 ## Misc
+* reading progress bar
+`Menu`
+
 * save settings, exits and back to filechooser:
 `Alt`+`Back`
 

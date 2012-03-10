@@ -124,6 +124,11 @@ Cropping is defined on odd/even page level and for page on which bounding box is
 * rotate 10 degrees counterclockwise:
 `J`
 
+* rotate screen 90 degrees counterclockwise:
+`Shift`+`K`
+
+* rotate screen 90 degrees clockwise:
+`Shift`+`J`
 
 ## Jump history
 

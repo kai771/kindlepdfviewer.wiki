@@ -40,6 +40,9 @@ Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands fo
 * 100% of document (i.e. last page):
 `0`
 
+* jump to a specific by number:
+`G`
+
 ## Zoom
 * zoom to fit content height:
 `↑` + `D`

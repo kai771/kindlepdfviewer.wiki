@@ -12,7 +12,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * New key binds `Home`, used to exit program directly while reading
 * One bug fix in fit-to-content mode
 * Two bug fixes in two column mode
-* Compile with optimization options, much faster
+* Compile with optimization options enabled, much faster
 * Jump history can be restored when you open the book next time
 * Notes support for jump history. notes are auto generated according to the TOC section where the page is in. you can change it by editing the book setting file (the one that generated in the same directory with your book).
 * New two column mode without margins, invoked by `Shift`+`F`

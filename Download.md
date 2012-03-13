@@ -30,6 +30,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * 90 degree rotation support. `Shift`+`K` and `Shift`+`J`.
 * Reading progress bar with Key `Menu`.
 * Goto input box in reading mode.
+* Rewrite caching strategy.
 
 
 ## [kindlepdfviewer-09c6c10][09c6c10]

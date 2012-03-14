@@ -4,6 +4,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 ## Features under development
 
 * Menu in reading mode
+* Help page
 
 ## Changes to be included in next release 
 

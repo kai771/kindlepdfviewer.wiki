@@ -120,7 +120,9 @@ Cropping is defined on odd/even page level and for page on which bounding box is
 * decrease Gamma (dimmer):
 `-`
 
+
 ## Rotate
+
 * rotate 10 degrees couterclockwise:
 `K`
 
@@ -132,6 +134,7 @@ Cropping is defined on odd/even page level and for page on which bounding box is
 
 * rotate screen 90 degrees clockwise:
 `Shift`+`J`
+
 
 ## Jump history
 

@@ -1,7 +1,7 @@
 # ShortCuts for Reader
 This page aims to list all the available shortcuts that you can use when reading documents (curently supported PDF and DJVU formats).
 
-Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands for page up key, `+` stands for volumn plus key.
+Tips: `>` stands for page down key and `<` stands for page up key, `+` stands for volumn plus key.
 
 ## Move
 * next page:
@@ -45,13 +45,13 @@ Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands fo
 
 ## Zoom
 * zoom to fit content height:
-`↑` + `D`
+`Shift` + `D`
 
 * zoom to fit content width:
-`↑` + `S`
+`Shift` + `S`
 
 * zoom to fit content:
-`↑` + `A`
+`Shift` + `A`
 
 	min(fit content height, fit content width)
 
@@ -72,20 +72,20 @@ Tips: `↑` stands for shift key, `>` stands for page down key and `<` stands fo
 	this will activate manual zoom described below, use fiveway to navigate down,right or up,left
 
 * zoom to first column without margins:
-`↑` + `F`
+`Shift` + `F`
 
 	useful if you get unneeded white margin on top and left when using just `F`
 
 ## Zoom manually
 
 * zoom in by incrementing 20%:
-`↑` + `>`
+`Shift` + `>`
 
 * zoom in by incrementing 10%:
 `Alt` + `>`
 
 * zoom out by decrementing 20%:
-`↑` + `<`
+`Shift` + `<`
 
 * zoom out by decrementing 10%:
 `Alt` + `<`
@@ -108,7 +108,7 @@ Cropping is defined on odd/even page level and for page on which bounding box is
 `Z`
 
 * remove custom bbox for current page:
-`↑` + `Z`
+`Shift` + `Z`
 
 * toggle custom bbox on/off:
 `Alt` + `Z`

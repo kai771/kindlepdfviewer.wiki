@@ -7,7 +7,10 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * Help page
 * Text highlight in DjVu
 
-## Changes to be included in next release 
+## Changes to be included in next release
+(Development just started after latest release)
+
+## [kindlepdfviewer-7b120b0 (Release 2012.03)][v2012.03]
 
 * DJVU support
 * Human readable and editable settings files
@@ -53,7 +56,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 
 [09c6c10]:https://github.com/downloads/houqp/kindlepdfviewer/kindlepdfviewer-09c6c10.zip
-
+[v2012.03]:https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-7b120b0.zip
 [de1725d_two_columns]:https://github.com/downloads/dpavlin/kindlepdfviewer/kindlepdfviewer-de1725d.zip
 [de1725d_release_note]:http://www.mobileread.com/forums/showpost.php?p=1986344&postcount=93
 [two_column_demo]:http://www.youtube.com/watch?v=moiRFi6Ttp4

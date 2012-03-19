@@ -8,7 +8,9 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * Text highlight in DjVu
 
 ## Changes to be included in next release
-(Development just started after latest release)
+
+* fix for buggy rotation of pages that specify their own rotation (PDF)
+* XPS and basic CBZ support (no CBR yet, sorry)
 
 ## [kindlepdfviewer-7b120b0 (Release 2012.03)][v2012.03]
 

@@ -5,11 +5,12 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 * Menu in reading mode
 * Text highlight in DjVu
+* Cursor support in inputbox
 * EPUB support
 
 ## Changes to be included in next release
 
-* fix for buggy rotation of pages that specify their own rotation (PDF)
+* Fix for buggy rotation of pages that specify their own rotation (PDF)
 * XPS and basic CBZ support (no CBR yet, sorry)
 * Input passwords for PDFs
 * Help page

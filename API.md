@@ -26,6 +26,12 @@ blitbuffer:paintRect(x, y, w, h, c)
 ```
 Paint a rectangle that starts from point (`x`,`y`), with `w` as width, `h` as height and fill it with color `c`.
 
+### invertRect
+```lua
+blitbuffer:invertRect(x, y, w, h)
+```
+Invert a rectangle that starts from point (`x`,`y`), with `w` as width, `h` as height and fill it with XOR 0xFF
+
 
 ## pdfpage (pdf.c)
 ### getSize (getPageSize)

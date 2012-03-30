@@ -5,7 +5,6 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 * Menu in reading mode
 * Text highlight in DjVu
-* Cursor support in inputbox
 * EPUB support
 
 ## Changes to be included in next release
@@ -14,6 +13,8 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * XPS and basic CBZ support (no CBR yet, sorry)
 * Input passwords for PDFs
 * Help page
+* Cursor support in inputbox
+* Bug fix in menus
 
 ## [kindlepdfviewer-7b120b0 (Release 2012.03)][v2012.03]
 

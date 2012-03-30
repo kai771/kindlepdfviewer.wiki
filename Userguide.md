@@ -23,6 +23,8 @@ The maximum memory usage for caching. The larger you set, the more pages will be
 * `cache_max_ttl`:
 The maximum time to live for each cache entry. The larger you set, the more pages will be cached while reading. Default to 20.
 
+There is also muPDF memory limit which is currently hard-coded to 64M, see https://github.com/hwhw/kindlepdfviewer/issues/79
+
 #### example for .reader.kpdfview.lua:
 ```lua
 -- we can read Lua syntax here!

@@ -33,6 +33,7 @@ return {
 	["cache_max_ttl"] = 20,
 	["lastfile"] = "/mnt/us/documents/test.djvu",
 	["cfont"] = "sans",
+        ["partial_refresh_count"] = 5,
 	["pan_overlap_vertical"] = 30
 }
 ```

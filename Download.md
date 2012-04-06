@@ -6,6 +6,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * Menu in reading mode
 * Text highlight in DjVu
 * EPUB, TXT, RTF, HTML, FB2, CHM support
+* Bug fix in screen saver
 
 
 ## Changes to be included in next release

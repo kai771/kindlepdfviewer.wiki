@@ -5,8 +5,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 * Menu in reading mode
 * Text highlight in DjVu
-* EPUB support
-* memory usage control
+* EPUB, TXT, RTF, HTML, FB2, CHM support
 
 
 ## Changes to be included in next release
@@ -19,6 +18,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * Bug fix in menus
 * shortcut for manual full screen refresh, `Shift`+`R`.
 * configurable entry in `.reader.kpdfview.lua` for partial refresh counts.
+* memory usage control
 
 
 ## [kindlepdfviewer-7b120b0 (Release 2012.03)][v2012.03]

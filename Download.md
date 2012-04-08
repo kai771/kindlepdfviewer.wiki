@@ -10,6 +10,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 * Fix for buggy rotation of pages that specify their own rotation (PDF)
 * XPS and basic CBZ support (no CBR yet, sorry)
+* EPUB, TXT, RTF, HTML, FB2, CHM support
 * Input passwords for PDFs
 * Help page
 * Cursor support in inputbox
@@ -18,7 +19,6 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * configurable entry in `.reader.kpdfview.lua` for partial refresh counts.
 * improved memory usage control
 * Text highlight in DjVu
-* EPUB, TXT, RTF, HTML, FB2, CHM support
 * Bug fix in screen saver
 
 

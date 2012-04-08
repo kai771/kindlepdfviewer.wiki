@@ -10,7 +10,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 * Fix for buggy rotation of pages that specify their own rotation (PDF)
 * XPS and basic CBZ support (no CBR yet, sorry)
-* EPUB, TXT, RTF, HTML, FB2, CHM support
+* EPUB, TXT, RTF, HTML, FB2, CHM support （Thanks to CREngine）
 * Input passwords for PDFs
 * Help page
 * Cursor support in inputbox

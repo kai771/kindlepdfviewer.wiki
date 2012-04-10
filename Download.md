@@ -4,6 +4,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 ## Features under development
 
 * Menu in reading mode
+* highlight support for Pdf
 
 
 ## Changes to be included in next release
@@ -15,11 +16,12 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * Help page
 * Cursor support in inputbox
 * Bug fix in menus
-* shortcut for manual full screen refresh, `Shift`+`R`.
-* configurable entry in `.reader.kpdfview.lua` for partial refresh counts.
-* improved memory usage control
+* Shortcut for manual full screen refresh, `Shift`+`R`.
+* Configurable entry in `.reader.kpdfview.lua` for partial refresh counts.
+* Improved memory usage control
 * Text highlight in DjVu
 * Bug fix in screen saver
+* Show overlap when moving with pan_by_page
 
 
 ## [kindlepdfviewer-7b120b0 (Release 2012.03)][v2012.03]

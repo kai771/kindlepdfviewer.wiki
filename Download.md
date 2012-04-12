@@ -4,7 +4,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 ## Features under development
 
 * Menu in reading mode
-* highlight support for Pdf
+
 
 
 ## Changes to be included in next release
@@ -20,6 +20,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * Configurable entry in `.reader.kpdfview.lua` for partial refresh counts.
 * Improved memory usage control
 * Text highlight in DjVu
+* Text highlight in Pdf
 * Bug fix in screen saver
 * Show overlap when moving with pan_by_page
 

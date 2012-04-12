@@ -1,5 +1,7 @@
 # API
 sorted by modules and files.
+**This is still imcomplete. If in doubt, ask - or look into the source files.**
+
 
 Note: point (xpos, ypos) stands for left-down corner, while point (x, y) stands for left-up corner.
 

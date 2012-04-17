@@ -9,7 +9,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 ## Changes to be included in next release
 
 * InfoMessage dialog on slow operations (search, open file, etc)
-* New launchpad shortcut `Shift`+`P`+`K` which kills Amazon framework before start to free up more memory (somewhat important on DXG with scanned pdfs)
+* New launchpad shortcut `Shift`+`P`+`K` which kills Amazon framework before start to free up more memory (somewhat important on DXG with scanned pdfs) `Shift`+`P`+`L` will open last document without framework
 * Menu in reading mode
 * Fix for buggy rotation of pages that specify their own rotation (PDF)
 * XPS and basic CBZ support (no CBR yet, sorry)

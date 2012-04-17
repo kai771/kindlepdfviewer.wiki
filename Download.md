@@ -3,12 +3,14 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 ## Features under development
 
-* Menu in reading mode
 
 
 
 ## Changes to be included in next release
 
+* InfoMessage dialog on slow operations (search, open file, etc)
+* New launchpad shortcut `Shift`+`P`+`K` which kills Amazon framework before start to free up more memory (somewhat important on DXG with scanned pdfs)
+* Menu in reading mode
 * Fix for buggy rotation of pages that specify their own rotation (PDF)
 * XPS and basic CBZ support (no CBR yet, sorry)
 * EPUB, TXT, RTF, HTML, FB2, CHM support （Thanks to CREngine）

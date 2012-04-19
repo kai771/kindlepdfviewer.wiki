@@ -1,7 +1,17 @@
+
 # ShortCuts for Reader
 This page aims to list all the available shortcuts that you can use when reading documents (curently supported PDF and DJVU formats).
 
 Tips: `>` stands for page down key and `<` stands for page up key, `+` stands for volumn plus key.
+
+
+> **NOTICE! NOTICE! NOTICE! NOTICE!!!**
+
+### This page is obsoleted and will not be maintained anymore, if you are using release 2012.04 or newer, please press `h` key while reading and refer to the help page. 
+
+
+***
+
 
 ## Move
 * next page:

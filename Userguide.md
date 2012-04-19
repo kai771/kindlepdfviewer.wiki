@@ -53,3 +53,6 @@ return {
 
 ### Book settings
 Each opened book will have a setting file called `name_of_the_book.kpdfview.lua`. You can edit these files to change the settings.
+
+
+## Trouble Shooting

@@ -4,10 +4,12 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 ## Features under development
 
 
-
-
 ## Changes to be included in next release
 
+
+## [kindlepdfviewer-30766f8 (Release 2012.04.1)][v2012.04.1]
+
+* We skipped announcing Release 2012.04, since some last-minute bug fixes came up
 * InfoMessage dialog on slow operations (search, open file, etc)
 * New launchpad shortcut `Shift`+`P`+`K` which kills Amazon framework before start to free up more memory (somewhat important on DXG with scanned pdfs). `Shift`+`P`+`L` will open last document without framework. `Shift`+`P`+`R` will restart the framework (try this if you have your kindle frozen).
 * Menu in reading mode

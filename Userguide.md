@@ -11,8 +11,10 @@ Reader settings are stored in `.reader.kpdfview.lua` under `kindlepdfviewer` fol
 * `lastfile`:
 The last file you open. If you run kindlepdfviewer in command line without any arguments, it will open this file.
 
-* `cfont`:
-The font for content display. Now we have 14 built in fonts. For details, please refer to `fontchooser.lua`.
+* `fontmap`:
+Font settings in various contexts:
+  * `cfont`: font for content dispaly
+  * `tfont`: font for title dispaly
 
 * `pan_overlap_vertical`:
 The overlap you gain when panning vertically. Default is 30.
@@ -23,17 +25,28 @@ The maximum memory usage for caching. The larger you set, the more pages will be
 * `cache_max_ttl`:
 The maximum time to live for each cache entry. The larger you set, the more pages will be cached while reading. Default to 20.
 
-There is also muPDF memory limit which is currently hard-coded to 64M, see https://github.com/hwhw/kindlepdfviewer/issues/79
+* `partial_refresh_count`:
+Counts of partial screen refresh before a full screen refresh. Set it to 0 if you want full screen refresh only.
 
 #### example for .reader.kpdfview.lua:
 ```lua
 -- we can read Lua syntax here!
 return {
-	["cache_max_memsize"] = 5242880,
+	["cache_max_memsize"] = 5*1024*1024,
 	["cache_max_ttl"] = 20,
 	["lastfile"] = "/mnt/us/documents/test.djvu",
-	["cfont"] = "sans",
-        ["partial_refresh_count"] = 5,
+	["fontmap"] = {
+		["infont"] = "droid/DroidSansMono.ttf",
+		["scfont"] = "droid/DroidSansMono.ttf",
+		["hpkfont"] = "droid/DroidSansMono.ttf",
+		["pgfont"] = "droid/DroidSans.ttf",
+		["hfont"] = "droid/DroidSans.ttf",
+		["ffont"] = "droid/DroidSans.ttf",
+		["cfont"] = "droid/DroidSans.ttf",
+		["tfont"] = "NimbusSanL-BoldItal.cff",
+		["rifont"] = "droid/DroidSans.ttf"
+	},
+	["partial_refresh_count"] = 5,
 	["pan_overlap_vertical"] = 30
 }
 ```

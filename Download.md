@@ -5,7 +5,10 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 
 ## Changes to be included in next release
-
+* Fix bugs in left page backward key handling
+* Fix bugs in highlight feature
+* Show current page in goto page inputbox
+* Fix bug in crengine's font setting menu
 
 ## [Release 2012.04.1 (kindlepdfviewer-30766f8.zip)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-30766f8.zip)
 

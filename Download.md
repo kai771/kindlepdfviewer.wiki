@@ -9,6 +9,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * Fix bugs in highlight feature
 * Show current page in goto page inputbox
 * Fix bug in crengine's font setting menu
+* Fix bugs in select menu (sometimes cannot select with five way key in DXG)
 
 ## [Release 2012.04.1 (kindlepdfviewer-30766f8.zip)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-30766f8.zip)
 

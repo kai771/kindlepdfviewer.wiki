@@ -2,7 +2,7 @@
 This page lists latest builts of kindlepdfviewer. You can also consider it as an unofficial changelog. ;-P
 
 ## Features under development
-
+* Brand new UI Framework
 
 ## Changes to be included in next release
 * Fix bugs in left page backward key handling

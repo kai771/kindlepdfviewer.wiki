@@ -5,6 +5,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * Brand new UI Framework
 
 ## Changes to be included in next release
+* Mobi support
 * Fix bugs in left page backward key handling
 * Fix bugs in highlight feature
 * Show current page in goto page inputbox

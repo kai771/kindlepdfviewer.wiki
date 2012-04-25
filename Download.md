@@ -9,7 +9,8 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * Fix bugs in left page backward key handling
 * Fix bugs in highlight feature
 * Show current page in goto page inputbox
-* Fix bug in crengine's font setting menu
+* Fix bug in creader's font setting menu
+* Fix bug in creader's help page
 * Fix bug in select menu (sometimes cannot select with five way key in DXG)
 * Fix font setting bug for some documents supported by CREngine.
 * Fix wrong page number in DjVu's TOC.

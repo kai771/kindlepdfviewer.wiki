@@ -14,7 +14,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * Fix bug in select menu (sometimes cannot select with five way key in DXG)
 * Fix font setting bug for some documents supported by CREngine.
 * Fix wrong page number in DjVu's TOC.
-* New shortcut 'x' to show manually cropped area in current page.
+* New shortcut 'x' to show bounding box of document or manually cropped area in current page.
 
 ## [Release 2012.04.1 (kindlepdfviewer-30766f8.zip)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-30766f8.zip)
 

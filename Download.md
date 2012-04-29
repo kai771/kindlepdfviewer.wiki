@@ -6,6 +6,8 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 ## Changes to be included in next release
 
+* `Shift`+`X` shortcut to select page crop using top-left and bottom-right point #35
+
 ## [Release 2012.04.2 (kindlepdfviewer-bb5c54d.zip)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-bb5c54d.zip)
 * Add mobi, zip, doc format support
 * Fix bugs in left page backward key handling
@@ -16,7 +18,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * Fix bug in select menu (sometimes cannot select with five way key in DXG)
 * Fix font setting bug for some documents supported by CREngine.
 * Fix wrong page number in DjVu's TOC.
-* New shortcut 'x' to show bounding box of document or manually cropped area in current page.
+* New shortcut `x` to show bounding box of document or manually cropped area in current page.
 * Key repetition in file chooser and in document view
 
 ## [Release 2012.04.1 (kindlepdfviewer-30766f8.zip)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-30766f8.zip)

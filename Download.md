@@ -7,6 +7,9 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 ## Changes to be included in next release
 
 * `Shift`+`X` shortcut to select page crop using top-left and bottom-right point #35
+* `Shift`+`P` shortcut to do screenshot. Raw image will be stored in `kindlepdfviewer/screenshots/`. (Patch by NuPogodi)
+* Document type detection for zip files. You need to rename your zip file to `FILE_NAME.EXTENTION.zip` to help with the detection.
+* Bug fix in inputbox, previously, it has issue with deleting.
 
 ## [Release 2012.04.2 (kindlepdfviewer-bb5c54d.zip)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-bb5c54d.zip)
 * Add mobi, zip, doc format support

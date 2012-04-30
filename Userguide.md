@@ -89,5 +89,7 @@ return {
 	-- ...
 }
 ```
+PS: The ranging of `line_color` is 0 to 15, you can view it as the intensity of the line to draw.
+
 
 ## Trouble Shooting

@@ -61,7 +61,7 @@ settings.
 
 Currently kindlepdfviewer supports two styles for highlights. The default style
 is **underscore**. This style has two more properties to configure, namely
-`line_width` and `line_color`. Or you can change to **marker** style by changing the `drawer` entry. In face, when you are selecting text to highlight, kindlepdfviewer is using the **marker** style.
+`line_width` and `line_color`. Or you can switch to **marker** style by changing the `drawer` entry. In fact, when you are selecting text to highlight, kindlepdfviewer is using the **marker** style.
 
 ```lua
 return {

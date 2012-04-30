@@ -6,7 +6,7 @@
 Currently, every settings file can be edited with any text editors, from notepad to Emacs/Vim. Setting files use **Lua** syntax, so remember to add a `,` to the end of every entry.
 
 ### Reader settings
-Reader settings are stored in `.reader.kpdfview.lua` under `kindlepdfviewer` folder. kindlepdfviwer supports following setting entries for reader:
+Reader settings are stored in `.reader.kpdfview.lua` under `kindlepdfviewer` folder. kindlepdfviewer supports following setting entries for reader:
 
 * `lastfile`:
 The last file you open. If you run kindlepdfviewer in command line without any arguments, it will open this file.
@@ -52,7 +52,43 @@ return {
 ```
 
 ### Book settings
-Each opened book will have a setting file called `name_of_the_book.kpdfview.lua`. You can edit these files to change the settings.
+Each opened book will have a setting file called
+`name_of_the_book.kpdfview.lua`. You can edit these files to change the
+settings.
 
+
+#### HighLights
+
+Currently kindlepdfviewer supports two styles for highlights. The default style
+is **underscore**. This style has two more properties to configure, namely
+`line_width` and `line_color`. Or you change change to **marker** style by changing
+the `drawer` entry. 
+
+```lua
+return {
+	-- ...
+	-- some other settings
+	-- ...
+	["highlight"] = {
+		[108] = {
+			[1] = {
+				[1] = {
+					["y0"] = 3690,
+					["x0"] = 360,
+					["y1"] = 3776,
+					["x1"] = 850
+				},
+				["text"] = "the equation in "
+			}
+		},
+		["line_width"] = 2,
+		["drawer"] = "underscore",
+		["line_color"] = 5
+	},
+	-- ...
+	-- some other settings
+	-- ...
+}
+```
 
 ## Trouble Shooting

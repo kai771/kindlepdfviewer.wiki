@@ -4,7 +4,9 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 ## Features under development
 * Brand new UI Framework
 
-## Changes to be included in next release
+## Changes to be included in next release 
+
+test build: [kindlepdfviewer-eaaff0d.zip][eaaff0d_test]
 
 * `Shift`+`X` shortcut to select page crop using top-left and bottom-right point #35
 * `Shift`+`P` shortcut to do screenshot. Raw image will be stored in `kindlepdfviewer/screenshots/`. (Patch by NuPogodi)
@@ -98,6 +100,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 [de1725d_two_columns]:https://github.com/downloads/dpavlin/kindlepdfviewer/kindlepdfviewer-de1725d.zip
 [de1725d_release_note]:http://www.mobileread.com/forums/showpost.php?p=1986344&postcount=93
 [two_column_demo]:http://www.youtube.com/watch?v=moiRFi6Ttp4
+[eaaff0d_test]:https://github.com/downloads/dpavlin/kindlepdfviewer/kindlepdfviewer-eaaff0d.zip
 
 [shortcut_guide]:https://github.com/hwhw/kindlepdfviewer/wiki/ShortCutsForPdfReader
 [user_guide]:https://github.com/hwhw/kindlepdfviewer/wiki/Userguide

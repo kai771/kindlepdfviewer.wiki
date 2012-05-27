@@ -6,12 +6,16 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 ## Changes to be included in next release 
 
-test build: [kindlepdfviewer-eaaff0d.zip][eaaff0d_test]
+test build: [kindlepdfviewer-78efdc7.zip][78efdc7_test]
 
 * `Shift`+`X` shortcut to select page crop using top-left and bottom-right point #35
 * `Shift`+`P` shortcut to do screenshot. Raw image will be stored in `kindlepdfviewer/screenshots/`. (Patch by NuPogodi)
 * Document type detection for zip files. You need to rename your zip file to `FILE_NAME.EXTENTION.zip` to help with the detection. (Patch by NuPogodi)
 * Bug fix in inputbox, previously, it has issue with deleting.
+* long lines (filenames in 'Document Info') are now splitted in more human-readable way @NuPogodi
+* fonts selection in filemanager (key 'F' or 'Aa') shows how font looks like @NuPogodi
+* preserve position inside cr-documents (epub, mobi, ...) when chaning fontface or line spacing @NuPogodi
+* TOC-menu and Fonts Menu  highlight the current item @NuPogodi
 
 
 ## [Release 2012.04.2 (kindlepdfviewer-bb5c54d.zip)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-bb5c54d.zip)
@@ -100,7 +104,7 @@ test build: [kindlepdfviewer-eaaff0d.zip][eaaff0d_test]
 [de1725d_two_columns]:https://github.com/downloads/dpavlin/kindlepdfviewer/kindlepdfviewer-de1725d.zip
 [de1725d_release_note]:http://www.mobileread.com/forums/showpost.php?p=1986344&postcount=93
 [two_column_demo]:http://www.youtube.com/watch?v=moiRFi6Ttp4
-[eaaff0d_test]:https://github.com/downloads/dpavlin/kindlepdfviewer/kindlepdfviewer-eaaff0d.zip
+[78efdc7_test]:https://github.com/downloads/dpavlin/kindlepdfviewer/kindlepdfviewer-78efdc7.zip
 
 [shortcut_guide]:https://github.com/hwhw/kindlepdfviewer/wiki/ShortCutsForPdfReader
 [user_guide]:https://github.com/hwhw/kindlepdfviewer/wiki/Userguide

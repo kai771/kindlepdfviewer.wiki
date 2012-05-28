@@ -2,21 +2,24 @@
 This page lists latest builts of kindlepdfviewer. You can also consider it as an unofficial changelog. ;-P
 
 ## Features under development
-* Brand new UI Framework
+* Brand new UI Framework (see branch new_ui_code)
 
 ## Changes to be included in next release 
 
-test build: [kindlepdfviewer-78efdc7.zip][78efdc7_test]
 
+## [Release 2012.05 (kindlepdfviewer-202b6fc.zip)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-202b6fc.zip)
 * `Shift`+`X` shortcut to select page crop using top-left and bottom-right point #35
 * `Shift`+`P` shortcut to do screenshot. Raw image will be stored in `kindlepdfviewer/screenshots/`. (Patch by NuPogodi)
-* Document type detection for zip files. You need to rename your zip file to `FILE_NAME.EXTENTION.zip` to help with the detection. (Patch by NuPogodi)
+* Document type detection for zip files. (Patch by NuPogodi)
 * Bug fix in inputbox, previously, it has issue with deleting.
 * long lines (filenames in 'Document Info') are now splitted in more human-readable way @NuPogodi
 * fonts selection in filemanager (key 'F' or 'Aa') shows how font looks like @NuPogodi
 * preserve position inside cr-documents (epub, mobi, ...) when chaning fontface or line spacing @NuPogodi
 * TOC-menu and Fonts Menu  highlight the current item @NuPogodi
-
+* Nice icons (by NuPogodi)
+* File management functions (by NuPogodi)
+* Faster cursor in highlighting mode
+* kite support files (as suggested by NuPogodi)
 
 ## [Release 2012.04.2 (kindlepdfviewer-bb5c54d.zip)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-bb5c54d.zip)
 * Add mobi, zip, doc format support

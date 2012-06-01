@@ -3,7 +3,8 @@ Welcome to the kindlepdfviewer WIKI!
 You can check out the latest download from the [[Download]] page.
 
 ## Introduction
-TODO
+
+As you can probably guess, kindlepdfviewer is a document viewer for the Kindle.  Not just for PDFs but also DJVU, XPS, CBZ, FB2, TXT, HTML, RTF, CHM, and EPUB formats.  The initial kindlepdfviewer was built by [hawhill](http://www.mobileread.com/forums/member.php?u=86292) based on the [mupdf](http://www.mupdf.com/) source.  Since then it has come a long way, based on requests and updates by hawhill, NuPogodi, and others on the [mobileread forums](http://www.mobileread.com/forums/showthread.php?t=157047).
 
 ## User Documents
 * [[UserGuide]]

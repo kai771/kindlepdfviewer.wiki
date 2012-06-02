@@ -7,6 +7,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 ## Changes to be included in next release 
 * Bug fix for font handling (cache deadlock)
 * Current font can be made the default font in CREngine mode by Shift-F
+* Jump-to-percentage dialog in CREngine mode (ebook formats)
 
 ## [Release 2012.05 (kindlepdfviewer-202b6fc.zip)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-202b6fc.zip)
 * `Shift`+`X` shortcut to select page crop using top-left and bottom-right point #35

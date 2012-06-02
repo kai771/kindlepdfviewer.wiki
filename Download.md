@@ -5,7 +5,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * Brand new UI Framework (see branch new_ui_code)
 
 ## Changes to be included in next release 
-
+* Bug fix for font handling (cache deadlock)
 
 ## [Release 2012.05 (kindlepdfviewer-202b6fc.zip)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-202b6fc.zip)
 * `Shift`+`X` shortcut to select page crop using top-left and bottom-right point #35

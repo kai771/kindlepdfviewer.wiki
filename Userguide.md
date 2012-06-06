@@ -29,7 +29,7 @@ The maximum time to live for each cache entry. The larger you set, the more page
 Counts of partial screen refresh before a full screen refresh. Set it to 0 if you want full screen refresh only.
 
 * `cre_font`:
-Default font for document formats supported by CREngine from Cool Reader.
+Default font for document formats supported by CREngine from Cool Reader. You have to create this entry by yourself if not found.
 
 #### example for .reader.kpdfview.lua:
 ```lua

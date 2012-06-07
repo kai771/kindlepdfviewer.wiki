@@ -9,7 +9,8 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * Current font can be made the default font in CREngine mode by Shift-F
 * Jump-to-percentage dialog in CREngine mode (ebook formats) with "G" key press
 * Kindle 2 compatibility by setting a key code
-* Fix wrong page count in help page, reported by Verci. 
+* Fix wrong page count in help page, reported by Verci
+* Handle USB cable plug in/out events
 
 ## [Release 2012.05 (kindlepdfviewer-202b6fc.zip)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-202b6fc.zip)
 * `Shift`+`X` shortcut to select page crop using top-left and bottom-right point #35

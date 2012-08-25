@@ -3,6 +3,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 ## Features under development
 * Brand new UI Framework (see branch new_ui_code)
+* K4 support
 
 ## Changes to be included in next release 
 * Bug fix for font handling (cache deadlock)

@@ -7,6 +7,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 ## Changes to be included in next release
 * djvu gamma support and render mode by @tigran123
+* highlight search terms using new dot shortcut
 * Bug fix for font handling (cache deadlock)
 * Current font can be made the default font in CREngine mode by Shift-F
 * Jump-to-percentage dialog in CREngine mode (ebook formats) with "G" key press

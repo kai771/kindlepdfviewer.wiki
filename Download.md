@@ -5,7 +5,8 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * Brand new UI Framework (see branch new_ui_code)
 * K4 support
 
-## Changes to be included in next release 
+## Changes to be included in next release
+* djvu gamma support and render mode by @tigran123
 * Bug fix for font handling (cache deadlock)
 * Current font can be made the default font in CREngine mode by Shift-F
 * Jump-to-percentage dialog in CREngine mode (ebook formats) with "G" key press

@@ -8,7 +8,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 ## Changes to be included in next release
 [Build 2012-08-26 (kindlepdfviewer-0f22302.zip)](https://github.com/downloads/dpavlin/kindlepdfviewer/kindlepdfviewer-0f22302.zip)
 * djvu gamma support and render mode by @tigran123
-* highlight search terms using new dot shortcut @dpavlin
+* highlight search terms using new dot shortcut (in pdf and djvu only) @dpavlin
 * fixed inputbox default value
 * Bug fix for font handling (cache deadlock)
 * Current font can be made the default font in CREngine mode by Shift-F

@@ -6,6 +6,10 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * K4 support
 
 ## Changes to be included in next release
+* improvements to inputbox @NuPogodi
+* shift+K to get calculator in filechooser @NuPogodi
+* search highlight in CoolReader engine @dpavlin
+
 [Build 2012-08-26 (kindlepdfviewer-0f22302.zip)](https://github.com/downloads/dpavlin/kindlepdfviewer/kindlepdfviewer-0f22302.zip)
 * djvu gamma support and render mode by @tigran123
 * highlight search terms using new dot shortcut (in pdf and djvu only) @dpavlin

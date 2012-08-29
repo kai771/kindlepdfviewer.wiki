@@ -1,6 +1,9 @@
 How to submit my change on top of current development (which is master branch at origin).
 
 ```
+dpavlin@klin:/rest/cvs/kindlepdfviewer$ git remote -v | grep origin
+origin  git@github.com:hwhw/kindlepdfviewer.git (fetch)
+origin  git@github.com:hwhw/kindlepdfviewer.git (push)
 dpavlin@klin:/rest/cvs/kindlepdfviewer$ git fetch origin
 dpavlin@klin:/rest/cvs/kindlepdfviewer$ git checkout -b issue-235-toc-position origin/master
 M       djvulibre
@@ -41,7 +44,7 @@ To git@github.com:dpavlin/kindlepdfviewer.git
 This assumes that your copy of github source is named `dpavlin` as here:
 
 ```
-dpavlin@t61p:/rest/cvs/kindlepdfviewer$ git remote -v | grep dpavlin
+dpavlin@klin:/rest/cvs/kindlepdfviewer$ git remote -v | grep dpavlin
 dpavlin git@github.com:dpavlin/kindlepdfviewer.git (fetch)
 dpavlin git@github.com:dpavlin/kindlepdfviewer.git (push)
 ```

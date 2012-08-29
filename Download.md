@@ -6,6 +6,10 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * K4 support
 
 ## Changes to be included in next release
+
+[Build 2012-08-29 (kindlepdfviewer-25edd31.zip)](https://github.com/downloads/dpavlin/kindlepdfviewer/kindlepdfviewer-25edd31.zip)
+
+* opening TOC positions you to correct place in the tree
 * Long file names are cut off in the info window Issue #214
 * improvements to inputbox @NuPogodi
 * shift+K to get calculator in filechooser @NuPogodi

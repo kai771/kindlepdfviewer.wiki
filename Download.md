@@ -6,6 +6,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * K4 support
 
 ## Changes to be included in next release
+* Long file names are cut off in the info window Issue #214
 * improvements to inputbox @NuPogodi
 * shift+K to get calculator in filechooser @NuPogodi
 * search highlight in CoolReader engine @dpavlin

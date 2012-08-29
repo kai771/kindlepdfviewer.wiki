@@ -14,5 +14,6 @@ As you've probably guessed, kindlepdfviewer, or KPDFviewer, is a document viewer
 
 
 ## Dev Documents
+* [[Submitting code change|PullRequest]]
 * [[APIs|API]]
 * [[Design|Design]]

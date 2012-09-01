@@ -5,7 +5,19 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 * Brand new UI Framework (see branch new_ui_code)
 * K4 support
 
+## Latest development builds
+
+[@dpavlin's developer builds download]
+(https://github.com/dpavlin/kindlepdfviewer/downloads)
+
+This is nice way to get greatest and latest version of reader on which developers are working right now.
+Versions are anotated by git sha string.
+
+I will try to make them every few days, and eventually setup builder script to do it on each commit (or provide some sane update mechanism).
+
+
 ## Changes to be included in next release
+
 
 [Build 2012-08-29 (kindlepdfviewer-25edd31.zip)](https://github.com/downloads/dpavlin/kindlepdfviewer/kindlepdfviewer-25edd31.zip)
 

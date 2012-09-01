@@ -1,5 +1,7 @@
 How to submit my change on top of current development (which is master branch at origin).
 
+This assumes that your repository clone have `origin` which points to upstream hwhw's repository as shown below. If you did checkout from your forked copy, and origin points to your local fork, you can always add another remote and replace `origin` in this instructions with another remote name.
+
 ```
 dpavlin@klin:/rest/cvs/kindlepdfviewer$ git remote -v | grep origin
 origin  git@github.com:hwhw/kindlepdfviewer.git (fetch)

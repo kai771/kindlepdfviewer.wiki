@@ -7,8 +7,7 @@ This page lists latest builts of kindlepdfviewer. You can also consider it as an
 
 ## Latest development builds
 
-[@dpavlin's developer builds download]
-(https://github.com/dpavlin/kindlepdfviewer/downloads)
+[@dpavlin's developer builds of master branch](https://github.com/dpavlin/kindlepdfviewer/downloads) for Kindle with keyboard (Kindle 2, DX, DXG, K3) **not for Kindle 4** (NT or touch)
 
 This is nice way to get greatest and latest version of reader on which developers are working right now.
 Versions are anotated by git sha string.

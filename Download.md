@@ -5,7 +5,7 @@ This page lists latest builds of kindlepdfviewer and kpdfdjview. You can also co
 * Brand new UI Framework (see branch new_ui_code)
 * K4 support
 
-## Latest development builds
+## Latest kindlepdfviewer development builds
 
 [@dpavlin's developer builds of master branch](https://github.com/dpavlin/kindlepdfviewer/downloads) for Kindle with keyboard (Kindle 2, DX, DXG, K3) **not for Kindle 4** (NT or touch)
 

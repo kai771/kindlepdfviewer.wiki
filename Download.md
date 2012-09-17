@@ -1,5 +1,5 @@
 # Download Page
-This page lists latest builts of kindlepdfviewer. You can also consider it as an unofficial changelog. ;-P
+This page lists latest builds of kindlepdfviewer and kpdfdjview. You can also consider it as an unofficial changelog. ;-P
 
 ## Features under development
 * Brand new UI Framework (see branch new_ui_code)

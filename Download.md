@@ -16,12 +16,11 @@ I will try to make them every few days, and eventually setup builder script to d
 
 ## Latest kpdfdjview builds
 
-[@tigran123's builds of kpdfdjview branch](https://github.com/tigran123/kindlepdfviewer/wiki/Download)
+[@tigran123's builds of kpdfdjview branch](https://github.com/tigran123/kindlepdfviewer/wiki/Download) for Kindle with keyboard (Kindle 2, DX, DXG, K3) **not for Kindle 4** (NT or touch)
 
 This is where you can download the latest build of kpdfdjview and see which changes went into a particular release.
 
 ## Changes to be included in next release
-
 
 [Build 2012-08-29 (kindlepdfviewer-25edd31.zip)](https://github.com/downloads/dpavlin/kindlepdfviewer/kindlepdfviewer-25edd31.zip)
 

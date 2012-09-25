@@ -20,7 +20,23 @@ I will try to make them every few days, and eventually setup builder script to d
 
 This is where you can download the latest build of kpdfdjview and see which changes went into a particular release.
 
-## Changes to be included in next kindledfviewer release
+## Changelog
+
+Following is list of user-visible changes in code. If you are interested in details, `git log` or issues provide additional information about changes.
+
+* calculator in file manager
+* `Shift+Right` expands all TOC entries
+* deleting bookmarks
+* page rendering indicator - flashing boxes on top of screen, one for each page
+* cache crengine DOM in `cr3cache` directory to seed up repeated file open
+* Multi-level TOC support
+* `filemanager_expert_mode` setting to rename any files (not just ones associated with reader)
+* `Alt+<>` - zoom in 1% steps
+* `Shift+Up/Down` - increase / decrease Y-panning step
+* `Shift+Left/Right` - decrease / increase X-panning step
+* `M` - zoom mode menu
+* `Shift+R` - Change number of page refreshes before full page refresh (0 to always do full refresh)
+* crreader: fast navigation using `Shift+fiveway`: jump to previous / next TOC-entry; scroll 10 pages backwards / forward
 
 [Build 2012-08-29 (kindlepdfviewer-25edd31.zip)](https://github.com/downloads/dpavlin/kindlepdfviewer/kindlepdfviewer-25edd31.zip)
 

@@ -40,6 +40,7 @@ Following is list of user-visible changes in code. If you are interested in deta
 * `Shift+Up/Down` - increase / decrease Y-panning step
 * `Shift+Left/Right` - decrease / increase X-panning step
 * `M` - zoom mode menu
+* `R` - DjVu rendering mode menu
 * `Shift+R` - Change number of page refreshes before full page refresh (0 to always do full refresh)
 * crreader: fast navigation using `Shift+fiveway`: jump to previous / next TOC-entry; scroll 10 pages backwards / forward
 

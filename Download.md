@@ -16,12 +16,6 @@ Versions are anotated by git sha string.
 
 I will try to make them every few days, and eventually setup builder script to do it on each commit (or provide some sane update mechanism).
 
-## Latest kpdfdjview builds
-
-[@tigran123's builds of kpdfdjview branch](https://github.com/tigran123/kindlepdfviewer/wiki/Download) for Kindle with keyboard (Kindle 2, DX, DXG, K3) **not for Kindle 4** (NT or touch)
-
-This is where you can download the latest build of kpdfdjview and see which changes went into a particular release.
-
 ## Changelog
 
 Following is list of user-visible changes in code. If you are interested in details, `git log` or issues provide additional information about changes.

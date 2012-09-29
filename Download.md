@@ -21,14 +21,13 @@ I will try to make them every few days, and eventually setup builder script to d
 Following is list of user-visible changes in code. If you are interested in details, `git log` or issues provide additional information about changes.
 
 * calculator in file manager
-* `Shift+Right` expands all TOC entries
 * deleting bookmarks
 * deleting highlights via `Shift-N` list
 * better support for reading in twocolumn mode
 * more consistent handling of `<>` (Prev/Next) page keys in `Shift-S` (fit content) mode
 * page rendering indicator - flashing boxes on top of screen, one for each page
 * cache crengine DOM in `cr3cache` directory to speed up repeated file open
-* Multi-level TOC support
+* Multi-level TOC support (`Right`/`Left` - expand/collapse, `Shift-Right` - expand all)
 * `filemanager_expert_mode` setting to rename any files (not just ones associated with reader)
 * `Alt+<>` - zoom in 1% steps
 * `Shift+Up/Down` - increase / decrease Y-panning step

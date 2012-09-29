@@ -25,7 +25,7 @@ Following is list of user-visible changes in code. If you are interested in deta
 * deleting bookmarks
 * deleting highlights via `Shift-N` list
 * better support for reading in twocolumn mode
-* more consistent handling of `Next` page key in `Shift-S` (fit content) mode
+* more consistent handling of `<>` (Prev/Next) page keys in `Shift-S` (fit content) mode
 * page rendering indicator - flashing boxes on top of screen, one for each page
 * cache crengine DOM in `cr3cache` directory to speed up repeated file open
 * Multi-level TOC support

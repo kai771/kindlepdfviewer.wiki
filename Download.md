@@ -33,7 +33,7 @@ Following is list of user-visible changes in code. If you are interested in deta
 * better support for reading in twocolumn mode
 * more consistent handling of `Next` page key in `Shift-S` (fit content) mode
 * page rendering indicator - flashing boxes on top of screen, one for each page
-* cache crengine DOM in `cr3cache` directory to seed up repeated file open
+* cache crengine DOM in `cr3cache` directory to speed up repeated file open
 * Multi-level TOC support
 * `filemanager_expert_mode` setting to rename any files (not just ones associated with reader)
 * `Alt+<>` - zoom in 1% steps

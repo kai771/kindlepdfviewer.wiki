@@ -20,6 +20,8 @@ I will try to make them every few days, and eventually setup builder script to d
 
 Following is list of user-visible changes in code. If you are interested in details, `git log` or issues provide additional information about changes.
 
+* information about folders
+* improved support for GUI-configurable font faces
 * calculator in file manager
 * deleting bookmarks
 * deleting highlights via `Shift-N` list

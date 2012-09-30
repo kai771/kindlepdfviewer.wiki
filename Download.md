@@ -22,7 +22,7 @@ Following is list of user-visible changes in code. If you are interested in deta
 
 * information about folders
 * improved support for GUI-configurable font faces
-* calculator in file manager
+* calculator (`Shift-K` in file manager)
 * deleting bookmarks
 * deleting highlights via `Shift-N` list
 * better support for reading in twocolumn mode
@@ -36,6 +36,7 @@ Following is list of user-visible changes in code. If you are interested in deta
 * `Shift+Left/Right` - decrease / increase X-panning step
 * `M` - zoom mode menu
 * `R` - DjVu rendering mode menu
+* In `Menu` mode `C` clears internal cache and `D` clears document cache
 * `Shift+R` - Change number of page refreshes before full page refresh (0 to always do full refresh)
 * crreader: fast navigation using `Shift+fiveway`: jump to previous / next TOC-entry; scroll 10 pages backwards / forward
 

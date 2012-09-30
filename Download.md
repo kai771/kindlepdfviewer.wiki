@@ -37,8 +37,9 @@ Following is list of user-visible changes in code. If you are interested in deta
 * `M` - zoom mode menu
 * `R` - DjVu rendering mode menu
 * In `Menu` mode `C` clears internal cache and `D` clears document cache
-* `Shift+R` - Change number of page refreshes before full page refresh (0 to always do full refresh)
-* crreader: fast navigation using `Shift+fiveway`: jump to previous / next TOC-entry; scroll 10 pages backwards / forward
+* `Shift+R` - Set the number of page turns before a full screen refresh (0 to always do full refresh)
+* crereader: fast navigation using `Shift+fiveway`: jump to previous / next TOC-entry; scroll 10 pages backwards / forward
+* upgraded crengine to 3.0.57-15
 
 [Build 2012-08-29 (kindlepdfviewer-25edd31.zip)](https://github.com/downloads/dpavlin/kindlepdfviewer/kindlepdfviewer-25edd31.zip)
 

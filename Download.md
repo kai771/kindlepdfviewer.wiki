@@ -20,6 +20,9 @@ I will try to make them every few days, and eventually setup builder script to d
 
 Following is list of user-visible changes in code. If you are interested in details, `git log` or issues provide additional information about changes.
 
+[Release 2012.09 (kindlepdfviewer-3bd8c5c.zip)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-3bd8c5c.zip)
+
+* panning in fit to content mode will return to fit to content on page change
 * information about folders
 * improved support for GUI-configurable font faces
 * calculator (`Shift-K` in file manager)

@@ -23,6 +23,7 @@ Following is list of user-visible changes in code. If you are interested in deta
 * Fixed performance issue with viewing scanned books in two column mode
 * Added TTS (text to speech) support (in EXPERIMENTAL mode only)
 * Removed page rendering indicator as it affects performance
+* Full screen refresh after each page by default
 
 ## [Release 2012.09 (kindlepdfviewer-v2012.09-2-g53a6049)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-v2012.09-2-g53a6049.zip)
 

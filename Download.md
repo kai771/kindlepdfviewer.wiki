@@ -20,6 +20,10 @@ I will try to make them every few days, and eventually setup builder script to d
 
 Following is list of user-visible changes in code. If you are interested in details, `git log` or issues provide additional information about changes.
 
+* Fixed performance issue with viewing scanned books in two column mode
+* Added TTS (text to speech) support (in EXPERIMENTAL mode only)
+* Removed page rendering indicator as it affects performance
+
 ## [Release 2012.09 (kindlepdfviewer-v2012.09-2-g53a6049)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-v2012.09-2-g53a6049.zip)
 
 * panning in fit to content mode will return to fit to content on page change

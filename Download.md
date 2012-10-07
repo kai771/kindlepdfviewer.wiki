@@ -27,6 +27,8 @@ Following is list of user-visible changes in code. If you are interested in deta
 * Disabled crengine warnings and debug messages (which can happen at the rate of thousand per second!)
 * Don't crash on opening files via stale history entry
 * Show detailed DjVu page info in `Menu`
+* Show program version in file manager Help header (`H` key)
+* Don't kern text in menu items (set with monospaced font)
 
 ## [Release 2012.09 (kindlepdfviewer-v2012.09-2-g53a6049)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-v2012.09-2-g53a6049.zip)
 

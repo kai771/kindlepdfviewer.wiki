@@ -29,6 +29,7 @@ Following is list of user-visible changes in code. If you are interested in deta
 * Show detailed DjVu page info in `Menu`
 * Show program version in file manager Help header (`H` key)
 * Don't kern text in menu items (set with monospaced font)
+* Added `O` command which toggles showing overlapping page areas via dimmed box
 
 ## [Release 2012.09 (kindlepdfviewer-v2012.09-2-g53a6049)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-v2012.09-2-g53a6049.zip)
 

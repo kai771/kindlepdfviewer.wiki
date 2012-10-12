@@ -20,7 +20,7 @@ I will try to make them every few days, and eventually setup builder script to d
 
 Following is list of user-visible changes in code. If you are interested in details, `git log` or issues provide additional information about changes.
 
-* Picture viewer (currently supports grayscale jpeg files only)
+* Picture viewer (currently supports colour and grayscale JPEG files)
 * Fixed performance issue with viewing scanned books in two column mode
 * Added TTS (text to speech) support (in EXPERIMENTAL mode only)
 * Removed page rendering indicator as it affects performance

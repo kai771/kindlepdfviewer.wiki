@@ -33,7 +33,7 @@ Following is list of user-visible changes in code. If you are interested in deta
 * Added `O` command which toggles showing overlapping page areas via dimmed box
 * Adjust the font size used by each PDF local link shortcut to match the link size
 * Added `Shift-L` command to toggle showing underlines for local links
-* Added `Alt-H/J` commands for cycling through TOC entries
+* Added `Alt-H/J` commands for cycling through TOC entries in PDF/DjVu files
 * Added `Alt-K/L` commands for cycling through bookmark entries
 
 ## [Release 2012.09 (kindlepdfviewer-v2012.09-2-g53a6049)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-v2012.09-2-g53a6049.zip)

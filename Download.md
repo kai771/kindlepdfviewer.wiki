@@ -19,7 +19,7 @@ I will try to make them every few days, and eventually setup builder script to d
 
 Following is list of user-visible changes in code. If you are interested in details, `git log` or issues provide additional information about changes.
 
-* Link shortcuts for crengine formats (epub, mobi, chm, html...)
+* Link shortcuts for crengine formats (epub, mobi, fb2, chm, html...)
 * Picture viewer (currently supports colour and grayscale JPEG files)
 * Fixed performance issue with viewing scanned books in two column mode
 * Added TTS (text to speech) support (in EXPERIMENTAL mode only)

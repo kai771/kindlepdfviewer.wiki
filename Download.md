@@ -19,7 +19,7 @@ I will try to make them every few days, and eventually setup builder script to d
 
 Following is list of user-visible changes in code. If you are interested in details, `git log` or issues provide additional information about changes.
 
-* "PDF and DjVu reflow" feature (toggled by `Alt-R` key within a PDF or DjVu file). In quotes because really it is much more subtle and powerful than the conventional PDF reflow that is based on the extraction of characters from the PDF and rendering their glyphs at any desired magnification. More accurately this new feature should be called "adaptive real-time image analysis" as it analyzes the page image and splits it into sub-image groups, preserving those entities (like mathematical formulas) which must be kept as a whole.
+* "PDF and DjVu reflow" feature (toggled by `Alt-F` key within a PDF or DjVu file). In quotes because really it is much more subtle and powerful than the conventional PDF reflow that is based on the extraction of characters from the PDF and rendering their glyphs at any desired magnification. More accurately this new feature should be called "adaptive real-time image analysis" as it analyzes the page image and splits it into sub-image groups, preserving those entities (like mathematical formulas) which must be kept as a whole.
 * Link shortcuts for crengine formats (epub, mobi, fb2, chm, html...)
 * Picture viewer (currently supports colour and grayscale JPEG files)
 * Fixed performance issue with viewing scanned books in two column mode

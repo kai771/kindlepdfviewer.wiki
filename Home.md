@@ -13,6 +13,7 @@ As you've probably guessed, kindlepdfviewer, or KPDFviewer, is a document viewer
 * [[UserGuide]]
 * [[ShortCuts for Reader|ShortCutsForReader]]
 * [[ShortCuts for File Browser|ShortCutsForFileBrowser]]
+* [[中文FAQ]]
 
 
 ## Dev Documents

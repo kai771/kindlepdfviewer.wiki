@@ -19,7 +19,8 @@ I will try to make them every few days, and eventually setup builder script to d
 
 Following is list of user-visible changes in code. If you are interested in details, `git log` or issues provide additional information about changes.
 
-* "PDF and DjVu reflow" feature (toggled by `Alt-C` key within a PDF or DjVu file). In quotes because really it is much more subtle and powerful than the conventional PDF reflow that is based on the extraction of characters from the PDF and rendering their glyphs at any desired magnification. More accurately this new feature should be called "adaptive real-time image analysis" as it analyzes the page image and splits it into sub-image groups, preserving those entities (like mathematical formulas) which must be kept as a whole.
+* "PDF and DjVu reflow" feature. In quotes because really it is much more subtle and powerful than the conventional PDF reflow that is based on the extraction of characters from the PDF and rendering their glyphs at any desired magnification. More accurately this new feature should be called "adaptive real-time image analysis" as it analyzes the page image and splits it into sub-image groups, preserving those entities (like mathematical formulas) which must be kept as a whole.
+* Reader chooser infrastructure. Opening the file for the first time allows to choose between multiple readers (if there are any, e.g. for PDF and DjVu between standard and reflow flavours) and remember this association either on per-file or on per-file-type basis.
 * Link shortcuts for crengine formats (epub, mobi, fb2, chm, html...)
 * Picture viewer (currently supports colour and grayscale JPEG files)
 * Fixed performance issue with viewing scanned books in two column mode
@@ -36,6 +37,7 @@ Following is list of user-visible changes in code. If you are interested in deta
 * Added `Shift-L` command to toggle showing underlines for local links
 * Added `Alt-H/J` commands for cycling through TOC entries in PDF/DjVu files
 * Added `Alt-K/L` commands for cycling through bookmark entries
+* Added ability to jump to any location in TOC (and other menus) quickly by pressing numbers 1,2,...,0. This is useful for books with huge Table of Contents lists like encyclopedias and dictionaries.
 
 ## [Release 2012.09 (kindlepdfviewer-v2012.09-2-g53a6049)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-v2012.09-2-g53a6049.zip)
 

@@ -38,6 +38,7 @@ Following is list of user-visible changes in code. If you are interested in deta
 * Added `Shift-L` command to toggle showing underlines for local links
 * Added `Alt-H/J` commands for cycling through TOC entries in PDF/DjVu files
 * Added `Alt-K/L` commands for cycling through bookmark entries
+* Added `C` command for "comics mode" (useful for some other books too, not just comics)
 * Added ability to jump to any location in TOC (and other menus) quickly by pressing numbers 1,2,...,0. This is useful for books with huge Table of Contents lists like encyclopedias and dictionaries.
 
 ## [Release 2012.09 (kindlepdfviewer-v2012.09-2-g53a6049)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-v2012.09-2-g53a6049.zip)

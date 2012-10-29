@@ -19,6 +19,8 @@ I will try to make them every few days, and eventually setup builder script to d
 
 Following is list of user-visible changes in code. If you are interested in details, `git log` or issues provide additional information about changes.
 
+## [Release 2012.10 (kindlepdfviewer-v2012.10)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-v2012.10.zip)
+
 * Added `Alt-S` command to PDF reader to extract all attachments on the current page. The attachments are saved in the same directory as the PDF file with their original filenames (i.e. those used when they were created). You can use either our own free `pdfattach` script (in the utils directory of source distribution) or Adobe Acrobat Pro commercial software to generate PDF files with other files embedded in them.
 * "PDF and DjVu reflow" feature. In quotes because really it is much more subtle and powerful than the conventional PDF reflow that is based on the extraction of characters from the PDF and rendering their glyphs at any desired magnification. More accurately this new feature should be called "adaptive real-time image analysis" as it analyzes the page image and splits it into sub-image groups, preserving those entities (like mathematical formulas) which must be kept as a whole.
 * Reader chooser infrastructure. Opening the file for the first time allows to choose between multiple readers (if there are any, e.g. for PDF and DjVu between standard and reflow flavours) and remember this association either on per-file or on per-file-type basis.

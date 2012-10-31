@@ -20,3 +20,11 @@ Though user still have plenty of options to locate an item in "Last Documents" q
 1. Press Numbers (Alt-Q... Alt-P) to jump to 10%, 20%,... 0% of the list instantly. Note user can press the first line of keyboard directly without the Alt modifier to input numbers in other places, but Alt modifier is needed in this case.
 1. Press s to search, which can filter result quickly.
 1. Just press and hold the five way button, the cursor moving speed is fast enough.
+
+## Change the margin color
+This is a temporary hack to change the color of pdf margin to make the margin box disappear.
+
+Use text editor to open unireader.lua under kpv folder, find this line
+`fb.bb:paintRect(0, 0, width, height, 8)`
+and change to
+`fb.bb:paintRect(0, 0, width, height, 0)`

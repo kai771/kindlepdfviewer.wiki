@@ -25,6 +25,9 @@ Though user still have plenty of options to locate an item in "Last Documents" q
 This is a temporary hack to change the color of pdf margin to make the margin box disappear.
 
 Use text editor to open unireader.lua under kpv folder, find this line
+
 `fb.bb:paintRect(0, 0, width, height, 8)`
+
 and change to
+
 `fb.bb:paintRect(0, 0, width, height, 0)`

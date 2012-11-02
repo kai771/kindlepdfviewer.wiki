@@ -23,6 +23,8 @@ As you've probably guessed, kindlepdfviewer, or KPDFviewer, is a document viewer
 * [[Design|Design]]
 * [Build Environment Setup Guide][build_env], by @Kai771
 * [[Bug Hunting in KPV]]
+* [nightly build script] by @chrox
 
 [sh_native_kpv]:http://www.mobileread.com/forums/showpost.php?p=2254365&postcount=749
 [build_env]:http://www.mobileread.com/forums/showpost.php?p=2227307&postcount=658
+[nightly build script]:https://gist.github.com/4002028

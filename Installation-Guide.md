@@ -1,10 +1,10 @@
 ## Using Launchpad
 
-1. Create a folder named "customupdates" on the Kindle and copy the zip file into it.
+1.  Firstly download the latest release from the [[Download]] page.
 
-2.  Firstly download the latest release from the [[Download]] page.
+2.  Create a folder named "customupdates" on the Kindle and copy the zip file into it.
 
-3.  Unzip it into you Kindle 3, DX or 2.
+3.  Unzip it into the "customupdates" folder and disconnect your Kindle 3, DX or 2 from PC.
 
 4.  If you are using Launchpad then you can delete the "kite" folder.
 
@@ -17,11 +17,11 @@
 
 ## Using Kite
 
-1. Create a folder named "customupdates" on the Kindle and copy the zip file into it.
+1.  Firstly download the latest release from the [[Download]] page.
 
-2.  Firstly download the latest release from the [[Download]] page.
+2.  Create a folder named "customupdates" on the Kindle and copy the zip file into it.
 
-3.  Unzip it into you Kindle 3, DX or 2.
+3.  Unzip it into the "customupdates" folder and disconnect your Kindle 3, DX or 2 from PC.
 
 4.  <strike>If you want you can delete the "launchpad" folder.</strike> _deleting that folder precludes KPDFviewer from starting, since the Kite pseudo-elements reference files in "launchpad"_
 

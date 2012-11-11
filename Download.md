@@ -3,7 +3,7 @@ This page lists latest builds of kindlepdfviewer and kpdfdjview. You can also co
 
 ## Features under development
 * Brand new UI Framework (see branch new_ui_code)
-* K4 support
+* Paperwhite support
 
 ## Latest kindlepdfviewer development builds
 

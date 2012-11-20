@@ -31,6 +31,7 @@ Following is list of user-visible changes in code. If you are interested in deta
 * Uniform timeout (1.5s) for all popup-messages
 * Compile djvulibre and LuaJIT as shared libraries
 * Move KOPTReader into a separate module and compile as shared library
+* Full File Manager functionality (inc files with no extensions)
 
 ## [Release 2012.10 (kindlepdfviewer-v2012.10)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-v2012.10.zip)
 

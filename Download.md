@@ -21,6 +21,19 @@ I will try to make them every few days, and eventually setup builder script to d
 
 Following is list of user-visible changes in code. If you are interested in details, `git log` or issues provide additional information about changes.
 
+* Lots of enhancements and bugfixes to KOPTReader (the PDF/DjVu reader with reflow)
+* Support for deleting bookmarks in crengine (fb2, mobi, epub, etc)
+* Force file manager in portrait mode on startup and on closing the document
+* Make `O` command (overlap enable/disable) more robust
+* Allow entering screensaver from a Help page
+* Share .zip format between PDFReader and CREReader (handled by reader-chooser infrastructure)
+* Optimized redrawing the current page
+* Add any jump from a link (regardless of the distance from source page) to the Jump History list
+* Multi-threaded precache in KOPTReader
+* Uniform timeout (1.5s) for all popup-messages
+* Compile djvulibre and LuaJIT as shared libraries
+* Move KOPTReader into a separate module and compile as shared library
+
 ## [Release 2012.10 (kindlepdfviewer-v2012.10)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-v2012.10.zip)
 
 * Added `Alt-S` command to PDF reader to extract all attachments on the current page. The attachments are saved in the same directory as the PDF file with their original filenames (i.e. those used when they were created). You can use either our own free `pdfattach` script (in the utils directory of source distribution) or Adobe Acrobat Pro commercial software to generate PDF files with other files embedded in them.

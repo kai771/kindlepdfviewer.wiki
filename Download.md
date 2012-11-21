@@ -19,6 +19,7 @@ I will try to make them every few days, and eventually setup builder script to d
 
 Following is list of user-visible changes in code. If you are interested in details, `git log` or issues provide additional information about changes.
 
+* Memory leak in KOPTReader fixed
 * Lots of enhancements and bugfixes to KOPTReader (the PDF/DjVu reader with reflow)
 * Support for deleting bookmarks in crengine (fb2, mobi, epub, etc)
 * Force file manager in portrait mode on startup and on closing the document
@@ -32,6 +33,9 @@ Following is list of user-visible changes in code. If you are interested in deta
 * Compile djvulibre and LuaJIT as shared libraries
 * Move KOPTReader into a separate module and compile as shared library
 * Full File Manager functionality (inc files with no extensions)
+* Added `Alt-.` command to toggle battery logging to `batlog.txt` file
+* Fixed deleting highlights via `Shift-N` command
+* Re-sort Last Documents list on open/close of a file
 
 ## [Release 2012.10 (kindlepdfviewer-v2012.10)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-v2012.10.zip)
 

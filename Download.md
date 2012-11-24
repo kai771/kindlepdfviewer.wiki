@@ -30,7 +30,7 @@ Following is list of user-visible changes in code. If you are interested in deta
 * Share .zip format between PDFReader and CREReader (handled by reader-chooser infrastructure)
 * Optimized redrawing the current page
 * Add any jump from a link (regardless of the distance from source page) to the Jump History list
-* Multi-threaded precache in KOPTReader
+* Multi-threaded precache in KOPTReader (can be disabled via `Aa` config)
 * Uniform timeout (1.5s) for all popup-messages
 * Compile djvulibre and LuaJIT as shared libraries
 * Move KOPTReader into a separate module and compile as shared library

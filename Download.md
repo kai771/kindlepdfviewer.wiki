@@ -19,6 +19,8 @@ I will try to make them every few days, and eventually setup builder script to d
 
 Following is list of user-visible changes in code. If you are interested in details, `git log` or issues provide additional information about changes.
 
+* Upgraded muPDF to the latest version with much better rendering of scanned files (make sure they are 300dpi or higher --- _never_ downsample your images!)
+* Upgraded LuaJIT to the latest version (various bugfixes)
 * Memory leak in KOPTReader fixed
 * Lots of enhancements and bugfixes to KOPTReader (the PDF/DjVu reader with reflow)
 * Support for deleting bookmarks in crengine (fb2, mobi, epub, etc)

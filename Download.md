@@ -5,11 +5,9 @@ This page lists latest builds of kindlepdfviewer. You can also consider it as an
 * Brand new UI Framework (see branch new_ui_code)
 * Paperwhite support
 
-## Latest kindlepdfviewer development builds
+## [Nightly builds of master branch](https://github.com/chrox/kindlepdfviewer/downloads)
 
-[Nightly builds of master branch](https://github.com/chrox/kindlepdfviewer/downloads) for Kindle with keyboard (Kindle 2, DX, DXG, K3) **not for Kindle 4 (NT or Touch) or Paperwhite**
-
-This is the easiest way to get the latest and greatest version of the reader on which developers are working right now. Versions are anotated by git sha string.
+These builds are for Kindle with keyboard (Kindle 2, DX, DXG, K3) **not for Kindle 4 (NT or Touch) or Paperwhite**. This is the easiest way to get the latest and greatest version of the reader on which developers are working right now. Versions are anotated by git sha string.
 
 ## [Release 2012.11 (kindlepdfviewer-v2012.11)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-v2012.11.zip)
 

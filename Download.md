@@ -1,5 +1,5 @@
 # Download Page
-This page lists latest builds of kindlepdfviewer and kpdfdjview. You can also consider it as an unofficial changelog. ;-P
+This page lists latest builds of kindlepdfviewer. You can also consider it as an unofficial changelog. ;-P
 
 ## Features under development
 * Brand new UI Framework (see branch new_ui_code)
@@ -7,15 +7,11 @@ This page lists latest builds of kindlepdfviewer and kpdfdjview. You can also co
 
 ## Latest kindlepdfviewer development builds
 
-[@chrox's nightly builds of master branch](https://github.com/chrox/kindlepdfviewer/downloads) for Kindle with keyboard (Kindle 2, DX, DXG, K3) **not for Kindle 4** (NT or touch)
-
-[@dpavlin's developer builds of master branch](https://github.com/dpavlin/kindlepdfviewer/downloads) for Kindle with keyboard (Kindle 2, DX, DXG, K3) **not for Kindle 4** (NT or touch)
+[Nightly builds of master branch](https://github.com/chrox/kindlepdfviewer/downloads) for Kindle with keyboard (Kindle 2, DX, DXG, K3) **not for Kindle 4 (NT or Touch) or Paperwhite**
 
 This is the easiest way to get the latest and greatest version of the reader on which developers are working right now. Versions are anotated by git sha string.
 
-I will try to make them every few days, and eventually setup builder script to do it on each commit (or provide some sane update mechanism).
-
-## Changelog
+## [Release 2012.11 (kindlepdfviewer-v2012.11)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-v2012.11.zip)
 
 Following is list of user-visible changes in code. If you are interested in details, `git log` or issues provide additional information about changes.
 

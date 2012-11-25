@@ -13,8 +13,6 @@ This is the easiest way to get the latest and greatest version of the reader on 
 
 ## [Release 2012.11 (kindlepdfviewer-v2012.11)](https://github.com/downloads/hwhw/kindlepdfviewer/kindlepdfviewer-v2012.11.zip)
 
-Following is list of user-visible changes in code. If you are interested in details, `git log` or issues provide additional information about changes.
-
 * Explain `C` command as "align viewport to top/bottom" and make bottom alignment default in single-column mode as well as two-column
 * Upgraded muPDF to the latest version with much better rendering of scanned files (make sure they are 300dpi or higher --- _never_ downsample your images!)
 * Upgraded LuaJIT to the latest version (various bugfixes)

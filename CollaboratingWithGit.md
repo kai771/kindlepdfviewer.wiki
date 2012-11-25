@@ -4,6 +4,28 @@ If you are new to Git, following are some of the resources you might find useful
 * http://try.github.com/
 * http://sixrevisions.com/resources/git-tutorials-beginners/
 
+## Get latest code from hw's official branch
+First you need to add the official repo to your remote repo list:
+```bash
+git remote add upstream git://github.com/hwhw/kindlepdfviewer.git
+```
+
+You can verify the remote repo is successfully added by using:
+```bash
+git remote -v show
+```
+
+Now you can pull the latest development code for the old code base:
+```bash
+git pull upstream master
+```
+
+Or latest development code for new ui code base:
+```bash
+git pull upstream new_ui_code
+```
+
+
 ## Get latest patches from other developer's branch
 First you need to add his/her own repo to your remote repo list:
 ```bash

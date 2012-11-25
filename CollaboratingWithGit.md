@@ -1,3 +1,31 @@
+## Basic
+If you are new to Git, following are some of the resources you might find useful:
+* [GitHub's blog post][new-to-git]
+* http://try.github.com/
+* http://sixrevisions.com/resources/git-tutorials-beginners/
+
+## Get latest patches from other developer's branch
+First you need to add his/her own repo to your remote repo list:
+```bash
+git remote add NAME REPO_ADDR
+```
+Where `NAME` is the alias name you want to give for the remote repo, for example:
+```bash
+git remote add dpavlin git://github.com/dpavlin/kindlepdfviewer.git
+```
+
+You can verify the remote repo is successfully added by using:
+```bash
+git remote -v show
+```
+
+Now you can merge their branch to your local branch. But before you do this, I recommend you create a new branch first and do experimental stuff on top of the new branch so you won't mess with the master branch:
+```
+git checkout -b NEW_TEST_BRANCH_NAME
+git pull dpavlin REMOTE_BRANCH_NAME
+```
+
+## Submitting code change
 How to submit my change on top of current development (which is master branch at origin).
 
 This assumes that your repository clone have `origin` which points to upstream hwhw's repository as shown below. If you did checkout from your forked copy, and origin points to your local fork, you can always add another remote and replace `origin` in this instructions with another remote name.
@@ -52,3 +80,9 @@ dpavlin git@github.com:dpavlin/kindlepdfviewer.git (push)
 ```
 
 Go to your github page and issue pull request
+
+
+
+
+
+[new-to-git]:https://github.com/blog/120-new-to-git

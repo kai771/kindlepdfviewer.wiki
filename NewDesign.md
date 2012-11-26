@@ -1,5 +1,5 @@
 ## Draw Page Code Path
-* **in readerview.lua:** ReaderView widget flag itself dirty
+* **in readerview.lua:** ReaderView widget flag itself dirty in `ReaderView:recalculate`
 * **in ui.lua:** UI main loop calls `ReaderView:paintTo`
 * **in readerview.lua:** `ReaderView:paintTo` calls `document:drawPage`
 * **in document.lua:** `document:drawPage` check for cache, if found, **return cache**

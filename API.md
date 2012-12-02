@@ -1,5 +1,6 @@
 # API
 sorted by modules and files.
+
 **This is still imcomplete. If in doubt, ask - or look into the source files.**
 
 
@@ -34,6 +35,11 @@ blitbuffer:invertRect(x, y, w, h)
 ```
 Invert a rectangle that starts from point (`x`,`y`), with `w` as width, `h` as height and fill it with XOR 0xFF
 
+### blitFrom
+```lua
+blitbuffer:blitFrom(bb, dst_x, dst_y, x_offs, y_offs, w, h)
+```
+Fill biltbuffer, starts from (`dst_x`, `dst_y`), with content from `bb`. The content is copied from `bb`, starts from (`x_offs`, `y_offs`), with `w` as width and `h` as height.
 
 ## pdfpage (pdf.c)
 ### getSize (getPageSize)

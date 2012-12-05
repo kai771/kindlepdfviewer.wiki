@@ -21,13 +21,10 @@ Though user still have plenty of options to locate an item in "Last Documents" q
 1. Press s to search, which can filter result quickly.
 1. Just press and hold the five way button, the cursor moving speed is fast enough.
 
-## Change the margin color
-This is a temporary hack to change the color of pdf margin to make the margin box disappear.
+ ## Change the margin color
+Some user would want to change the color of pdf margin to make the margin box disappear.
 
-Use text editor to open unireader.lua under kpv folder, find this line
+Use text editor to open defaults.lua under kpv folder, edit this line and change the value to 0.
 
-`fb.bb:paintRect(0, 0, width, height, 8)`
-
-and change to
-
-`fb.bb:paintRect(0, 0, width, height, 0)`
+-- background colour: 8 = gray, 0 = white, 15 = black
+DBACKGROUND_COLOR = 0

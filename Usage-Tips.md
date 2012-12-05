@@ -22,9 +22,10 @@ Though user still have plenty of options to locate an item in "Last Documents" q
 1. Just press and hold the five way button, the cursor moving speed is fast enough.
 
  ## Change the margin color
+
 Some user would want to change the color of pdf margin to make the margin box disappear.
 
 Use text editor to open defaults.lua under kpv folder, edit this line and change the value to 0.
+`-- background colour: 8 = gray, 0 = white, 15 = black`
 
--- background colour: 8 = gray, 0 = white, 15 = black
-DBACKGROUND_COLOR = 0
+`DBACKGROUND_COLOR = 0`

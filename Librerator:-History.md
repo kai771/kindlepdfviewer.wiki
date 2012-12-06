@@ -69,7 +69,7 @@ The user can also change default fonts and sizes for lists by editing correspond
 - Added setting of first page offset. This is useful when you have a book that starts page numbering with e.g. i, ii, iii, iv etc (for preface, table of conents pages etc), and the real page 1 is actually page 17 (for example). Without setting first page offset, every time you read “see page 128” you’ll have to remember to add 17 to that when you use Goto command. When you use first page offset command, you get a “First page is page no.” dialog. Enter 17 there. Now, you just have to enter 128 in that Goto dialog, and it will lead you to the right page. Real page numbers will be reported when you add bookmarks too. I suggest you set first page offset first time when you open the book and never change it. If you do, bookmarks will not lead to the right pages anymore. If you need to jump to the pages bellow 1, you can use Goto with negative numbers.
 This is also usefull when your document is a part of a book, for example it has pages 41-100. In this case, you should set first page offset to -41.
 
-- Alt-back will now only close book. Alt-Home will close the application (even when you have a book open. No need to first close book, then application like before)
+- Alt-back will now only close book. Alt-Home will close the application (even when you have a book opened. No need to first close book, then application like before)
 
 - librerator-prerelease.1.zip released
 

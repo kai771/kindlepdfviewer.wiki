@@ -1,4 +1,3 @@
-
 Librerator is a fork of KindlePDFViewer. I forked it after PR no.616 was merged, a little bit before version 2012.11 of KPV was released. I merged most of PRs after no.616, but not all.
 
 Before forking, I contributed a number of changes to KPV which ended up in KPV 2012.11. Most notable ones are:
@@ -25,22 +24,16 @@ Changes listed bellow are specific to Librerator and are not part of KPV 2012.11
 - Added separate setting for Info Messages delay for toggles in defaults.lua, because I don’t like having to watch at them for full 1.5 sec. If you want them to last longer, you can specify the value DINFO_TOGGLES in defaults.lua.
 
 - Changed some defaults to my liking:
-
->     option                            KPV        Librerator
->     DRCOUNTMAX 0        10
-
-> DSHIFT_Y                        50        100
-
-> DSTEP_MANUAL_ZOOM                16        25
-
-> DUNIREADER_SHOW_OVERLAP_ENABLE    true        false
-
-> DUNIREADER_SHOW_LINKS_ENABLE        true        false
-
-> DDJVUREADER_SHOW_OVERLAP_ENABLE    true        false
-
-> DKOPTREADER_SHOW_OVERLAP_ENABLE    true        false
-
+```
+option                           KPV        Librerator
+DRCOUNTMAX                       0            10
+DSHIFT_Y                         50           100
+DSTEP_MANUAL_ZOOM                16           25
+DUNIREADER_SHOW_OVERLAP_ENABLE   true        false
+DUNIREADER_SHOW_LINKS_ENABLE     true        false
+DDJVUREADER_SHOW_OVERLAP_ENABLE  true        false
+DKOPTREADER_SHOW_OVERLAP_ENABLE  true        false
+```
 - Changed keybindings for Zoom modes - most frequently used ones are usable without Shift now. Info (on Menu key on KPV) is now on Alt-Menu.
 
 - Changed the way manually set BBox works - now it doesn’t display a ruler and Q-P shortcuts. Instead, it’s a lot cleaner with only crosshairs displayed, and the step of moving them can be adjusted pressing “Q” for big, “A” for normal, “Z” for small - all configurable through defaults.lua. Using small step, BBox can now be set much more precisely. InfoMessage will now also show if it’s an odd or an even page.

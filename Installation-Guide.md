@@ -23,6 +23,6 @@
 
 3.  Unzip it into the "customupdates" folder and disconnect your Kindle 3, DX or 2 from PC.
 
-4.  <strike>If you want you can delete the "launchpad" folder.</strike> _deleting that folder precludes KPDFviewer from starting, since the Kite pseudo-elements reference files in "launchpad"_
+4.  If you want you can delete the "launchpad" folder.
 
 5.  Kite will present you with a choice of two pseudo-documents for starting KPDFviewer.

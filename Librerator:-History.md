@@ -71,5 +71,15 @@ This is also usefull when your document is a part of a book, for example it has 
 
 - Alt-back will now only close book. Alt-Home will close the application (even when you have a book opened. No need to first close the book, then application like before)
 
-- librerator-prerelease.1.zip released
+**- librerator-prerelease.1.zip released**
+
+- (Hopefully) fixed bugs reported by Iñigo, that prevented it working on K4NT out-of-the-box
+
+- Added full support for CREReader (epub/fb2 files). You should now be able to change font, font size, line spacing, add bookmarks, use goto etc.
+
+- fixed crashes with options like bbox when used in reader they're not supposed to be used with. Now it just reports that the option is not supported for that document type.
+
+**- librerator-prerelease.2.zip released**
+
+
 

@@ -83,3 +83,4 @@ This is also usefull when your document is a part of a book, for example it has 
 
 - bugfix: garbled screen on K4NT on exit if started from landscape (tnx to houqp)
 - option "Turn overlap on/off" renamed to "Turn overlap shading on/off"
+- key-binding for showing info is changed from Alt-Menu to Home

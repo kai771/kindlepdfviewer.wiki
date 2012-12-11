@@ -81,5 +81,6 @@ This is also usefull when your document is a part of a book, for example it has 
 
 **- librerator-prerelease.2.zip released**
 
-
+- bugfix: garbled screen on K4NT on exit if started from landscape (tnx to houqp)
+- 
 

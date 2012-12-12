@@ -85,4 +85,5 @@ This is also usefull when your document is a part of a book, for example it has 
 - option "Turn overlap on/off" renamed to "Turn overlap shading on/off"
 - key-binding for showing info is changed from Alt-Menu to Home
 - when setting first page offset, current page will now be displayed in brackets
+- implemented Follow Link feature from the Main Menu. Now K4NT owners can follow links too.
 

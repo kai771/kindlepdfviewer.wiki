@@ -73,7 +73,7 @@ This is also usefull when your document is a part of a book, for example it has 
 
 **- librerator-prerelease.1.zip released**
 
-- (Hopefully) fixed bugs reported by Iñigo, that prevented it working on K4NT out-of-the-box
+- fixed bugs reported by Iñigo, that prevented it working on K4NT out-of-the-box
 
 - Added full support for CREReader (epub/fb2 files). You should now be able to change font, font size, line spacing, add bookmarks, use goto etc.
 

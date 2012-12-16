@@ -86,4 +86,5 @@ This is also usefull when your document is a part of a book, for example it has 
 - key-binding for showing info is changed from Alt-Menu to Home
 - when setting first page offset, current page will now be displayed in brackets
 - implemented Follow Link feature from the Main Menu. Now K4NT owners can follow links too.
+- strings moved to lbrstrings.lua. This should enable easy localization. If anyone wants to translate, I'll be happy to include it in the next release.
 

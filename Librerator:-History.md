@@ -91,4 +91,6 @@ This is also usefull when your document is a part of a book, for example it has 
   - prevent closing app when Back key is pressed when choosing reader
   - pressing Back key when link shortcut keys are shown moves to the top of the page
   - when in fit-to-content-width, and you start panning, overlap should not be shown
+- Reflow settings now available through menu
+- When choosing reader, you can now now select "Remember this type(T)" pressing fw_left, and "Remember this File(F)" pressing fw_right. This is important for K4NT owners.
 

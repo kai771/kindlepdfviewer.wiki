@@ -87,4 +87,8 @@ This is also usefull when your document is a part of a book, for example it has 
 - when setting first page offset, current page will now be displayed in brackets
 - implemented Follow Link feature from the Main Menu. Now K4NT owners can follow links too.
 - strings moved to lbrstrings.lua. This should enable easy localization. If anyone wants to translate, I'll be happy to include it in the next release.
+- some bugfixes:
+  - prevent closing app when Back key is pressed when choosing reader
+  - pressing Back key when link shortcut keys are shown moves to the top of the page
+  - when in fit-to-content-width, and you start panning, overlap should not be shown
 

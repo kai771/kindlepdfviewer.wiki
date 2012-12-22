@@ -10,3 +10,5 @@ Librerator is a fork of KindlePDFViewer. As you've probably guessed, kindlepdfvi
 -
 [[K4NT Shortcut keys|K4NT Shortcut keys]]
 -
+[Download](http://www.mobileread.com/forums/showthread.php?t=198742)
+-

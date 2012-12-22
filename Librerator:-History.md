@@ -91,6 +91,16 @@ This is also usefull when your document is a part of a book, for example it has 
   - prevent closing app when Back key is pressed when choosing reader
   - pressing Back key when link shortcut keys are shown moves to the top of the page
   - when in fit-to-content-width, and you start panning, overlap should not be shown
-- Reflow settings now available through menu
-- When choosing reader, you can now now select "Remember this type(T)" pressing fw_left, and "Remember this File(F)" pressing fw_right. This is important for K4NT owners.
+- Reflow settings now available through menu.
+- When choosing reader, you can now select "Remember this type(T)" pressing fw_left, and "Remember this File(F)" pressing fw_right. This is important for K4NT owners.
+- Added K4NT specific shortcuts. You can see the list [here](https://github.com/kai771/kindlepdfviewer/wiki/K4NT-Shortcut-keys).
+- Librerator will now open documents exactly as you left them.
+- Font, font size and line spacing can now all be set as default in CREReader.
+- support for making custom keyboard layouts. User needs to make a copy of the file mykeyboard.default.lua, rename it to mykeyboard.lua and edit it.
+- in FileChooser, user can now save up to 3 “positions” for easy access with keys I, O, and P. Example: navigate to a dir, press Shift-I. Navigate to some other dir. Pressing "I" will lead you back to the first dir. Positions are remembered when you close Librerator.
+- Refresh count (number of page turns before full refresh) can now be set through menu.
+- a lot of improvements to CREReader. It uses page view mode now by default (old scroll mode is still available). In page view mode, a user can choose if he wants cre header displayed. She can also set header font through menus, and what is displayed in the header can be selected editing defaults.lua. CREReader will now also use hyphenation (tnx to tigran123), producing better looking pages.
+- Fixed bug that required pressing page turn buttons twice when turning page in CREReader in landscape mode (tnx to houqp)
+- gamma can now be set inputting a value in a dialog. Also available through menu.
 
+**- librerator-R1.zip, first official release released**

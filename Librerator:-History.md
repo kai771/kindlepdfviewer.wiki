@@ -104,3 +104,5 @@ This is also usefull when your document is a part of a book, for example it has 
 - gamma can now be set inputting a value in a dialog. Also available through menu.
 
 **- librerator-R1.zip, first official release released**
+
+- bugfix: left pg_fwd/pg_bck not working in crereader

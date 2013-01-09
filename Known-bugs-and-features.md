@@ -37,12 +37,12 @@ I don’t think this is really needed, so I have no plans to add it for now. Try
 I plan to add defaults.lua option to enable you to use Home to toggle crereader header instead of Info in R2 release (if I get to that). However, there is an issue with crereader header toggling (read next item)
 
 **- feature: toggling crereader header on/off will cause reading position to drift backwards**
-Because of the way how crenging hadles representation of files in page mode, drift is unavoidable. It might be possible to do a workaround that would possition you at the same spot when you turn on, and then immediatelly turn off header, it’s not that simple and I have no plans of fixing it for now. Compared to pdf/djvu files, you don’t lose anything if you keep header always on in epub/fb2/mobi files, but if it really bothers you, try using info instead of crereader header.
+Because of the way how crengine hadles representation of files in page mode, drift is unavoidable. It might be possible to do a workaround that would possition you at the same spot when you turn on, and then immediatelly turn off header, but it’s not that simple and I have no plans of fixing it for now. Compared to pdf/djvu files, you don’t lose anything if you keep header always on in epub/fb2/mobi files, but if it really bothers you, try using info instead of crereader header.
 
 **- feature: quick key shortcut for "enter" to avoid moving cursor to the "Ent" button? Home would be good. - requested by Iñigo**
 You can move cursor all the way up and press fw_press. Although I agree that Home would be better, I think that this is good enough. (too lazy to change)
 
 **- bug: when you change font, font size, or line spacing, some Table of Content might not be usable** (you’ll get “External links unsupported” message when you click on them, although ToC entry is not an external link). This is my fault, and I’ll probably fix it in R2 release (if I get to that). However, this is easily fixable by closing the document and opening it again. I don’t suppose anyone would constantly change font/font size/line spacing. One would usually set it once, and then proceed to read. Therefore, low priority.
 
-**- when opening Librerator, I’d like it to open my last book**
-This is actually present in KPV, and I removed it from Librerator wanting to simplify it. It is my opinion that only a few power users would use this, and that they would know how to add this by themselves. But, just in case, I added needed files to the same post from which you can download Librerator.
+**- feature: when opening Librerator, I’d like it to open my last book**
+This is actually present in KPV, and I removed it from Librerator wanting to simplify it. It is my opinion that only a few power users would use this, and that they would know how to add this by themselves. But, just in case someone needs it, you can find instructions [here](http://www.mobileread.com/forums/showpost.php?p=2374613&postcount=49).

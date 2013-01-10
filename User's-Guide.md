@@ -25,6 +25,10 @@ You can now start Librerator pressing Shift-L-L.
 - install [Kite](http://www.mobileread.com/forums/showthread.php?t=168270)
 - download [librerator-R1.zip](http://www.mobileread.com/forums/showthread.php?t=198742) and extract its contents to your Kindle's flash root
 
+**UPDATE:**
+Good news for K4NT users - **lovexiuxiu** posted update package for installing Kite on K4NT. You can get it [here](http://www.mobileread.com/forums/showpost.php?p=2373962&postcount=43).
+As far as I know, you don't even need jailbreak now. All you need is to download the file *update_kite_0.0.1_install-k4.rar* attached to that post. Unrar it, and you'll have 2 files. Put *update_kite_0.0.1_install-k4.bin* on the flash root of your K4NT, and then go [HOME] -> [MENU] > Settings -> [MENU] > Update Your Kindle. After your Kindle restarts, proceed with step 3 above.
+
 If this doesn't work for you, and you’re more of a savvy user, you can try starting it using ssh, going into librerator folder on your kindle and typing:
 ```
 ./librerator.sh /mnt/us/documents

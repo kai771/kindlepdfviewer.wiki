@@ -37,7 +37,7 @@ I don’t think this is really needed, so I have no plans to add it for now. Try
 I plan to add defaults.lua option to enable you to use Home to toggle crereader header instead of Info in R2 release (if I get to that). However, there is an issue with crereader header toggling (read next item)
 
 **- feature: toggling crereader header on/off will cause reading position to drift backwards**
-Because of the way how crengine hadles representation of files in page mode, drift is unavoidable. It might be possible to do a workaround that would possition you at the same spot when you turn on, and then immediatelly turn off header, but it’s not that simple and I have no plans of fixing it for now. Compared to pdf/djvu files, you don’t lose anything if you keep header always on in epub/fb2/mobi files, but if it really bothers you, try using info instead of crereader header.
+Because of the way how crengine handles representation of files in page mode, drift is unavoidable. It might be possible to do a workaround that would possition you at the same spot when you turn on, and then immediatelly turn off header, but it’s not that simple and I have no plans of fixing it for now. Compared to pdf/djvu files, you don’t lose anything if you keep header always on in epub/fb2/mobi files, but if it really bothers you, try using info instead of crereader header.
 
 **- feature: quick key shortcut for "enter" to avoid moving cursor to the "Ent" button? Home would be good. - requested by Iñigo**
 You can move cursor all the way up and press fw_press. Although I agree that Home would be better, I think that this is good enough. (too lazy to change)

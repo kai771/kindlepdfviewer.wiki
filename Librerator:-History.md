@@ -106,3 +106,4 @@ This is also usefull when your document is a part of a book, for example it has 
 **- librerator-R1.zip, first official release released**
 
 - bugfix: left pg_fwd/pg_bck not working in crereader
+- featurefix: closing book that was automatically opened as the last file on Librerator start will not exit Librerator anymore. Instead, it will go back to FileChooser, to the dir the book was in.

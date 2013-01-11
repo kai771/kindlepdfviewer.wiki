@@ -6,7 +6,7 @@
 It actually works on .epub, just not on all .epub. I don’t know why it doesn’t work on some of the .epub, but since it doesn’t work on same .epub in Cool Reader 3, I can only assume it’s some issue with CREngine. Nothing I can do about it.
 
 **- bug: left prev/next page don't work in CREReader - reported by Iñigo**
-I’m to blame for this. This is especially annoying for all the lefties out there. It will most definitely be fixed in R2 release (if I get to it), but in the meantime, you can find the patch [here](http://www.mobileread.com/forums/showpost.php?p=2374319&postcount=48).
+I’m to blame for this. This is especially annoying for all the lefties out there. It will most definitely be fixed in R2 release (if I get to it), but in the meantime, you can find the patch [here](http://www.mobileread.com/forums/showpost.php?p=2374319&postcount=48), or, if you prefer, [here](https://github.com/kai771/kindlepdfviewer/commit/2bdafe12055958953727e2b83295864f139b35bd)
 
 **- bug: in CREReader: fw_up does prev_page until the start of section, the other fw_* do nothing - reported by Iñigo**
 fw keys are used for panning. Fw_up/fw_down are meant to only be used in scroll mode. I forgot to do a check for scroll mode and disable them in page mode, hence some behaviour (like moving to previous page on fw_up). I consider this really low priority. I’ll probably fix it in the next R2 release (if I get to that). Please use fw_up/fw_down in scroll mode only.
@@ -28,7 +28,7 @@ This is my fault, forgot to add the commands. However, I consider it a really lo
 I'm not really familiar with crengine api. If someone finds the needed functions and documents them, I might be able to add it to Librerator. However, I myself find the margins just right though. Really low priority.
 
 **- feature: fw_left, fw_right turn -10/+10 pages - requested for by Iñigo**
-I don’t think many people would use it, but I might add it in the R2 release (if I get to that).
+I don’t think many people would use it, but I might add it in the R2 release (if I get to that). If you're impatient, you can use this [dirty hack](http://www.mobileread.com/forums/showpost.php?p=2376004&postcount=56).
 
 **- feature: option to customize crereader header font size - requested by Iñigo**
 I don’t think this is really needed, so I have no plans to add it for now. Try using different font. Tigran123 thinks that ideal font for this is Arial Narrow, but I can’t distribute that font. Default is Droid Sans Fallback, in order to support the highest amount of languages possible. You can add any font you like from your pc/mac to librerator/fonts folder on your Kindle.
@@ -46,3 +46,6 @@ You can move cursor all the way up and press fw_press. Although I agree that Hom
 
 **- feature: when opening Librerator, I’d like it to open my last book**
 This is actually present in KPV, and I removed it from Librerator wanting to simplify it. It is my opinion that only a few power users would use this, and that they would know how to add this by themselves. But, just in case someone needs it, you can find instructions [here](http://www.mobileread.com/forums/showpost.php?p=2374613&postcount=49).
+
+**- bug: when started from Kite Librerator - last file, closing document closes Librerator too - reported by by Iñigo**
+Actually, this hapens whenever you start Librerator with opening last document - no matter if you use Kite, Launchpad or SSH. It's a feature inherited from KPV, and seems it's been deliberate. It will be fixed in the R2 release (if I get to that). If it really bothers you, you can find the patch [here](https://github.com/kai771/kindlepdfviewer/commit/93e09754ec3ee7dcb0fbc552045612559c2e9986). 

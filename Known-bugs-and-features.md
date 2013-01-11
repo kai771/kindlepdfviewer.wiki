@@ -18,7 +18,7 @@ I think waiting on “bookmark deleted” dialog would be annoying, especially s
 I don’t know why this happens, and since I don’t have K4NT, it’s hard for me even to try to fix it (even if I knew where to begin). Please use ScreenKB-Home-ScreenKB-Home to exit, or use Menu/Exit Librerator.
 
 **- bug: if started from Kite, device will be unable to go to sleep - reported by Iñigo**
-Similar to previous item - it seems it’s caused by some incompatibility between Librerator and Kite. I wouldn’t even know where to begin to try and fix this.
+At first I thought that, similar to previous item, it might be caused by some incompatibility between Librerator and Kite. Now I think that it might be that K4NT handles going to sleep in a diffrent way from K3. I don't have K4NT, so I'm unlikely to fix this. If someone sends me the patch, I'll be glad to include it in the next release. However, I consider this low priority. Simply exit Librerator when you're not using it.
 
 **- bug: with "ScreenKB - Home -> exit Librerator", in "last documents", it does nothing - reported by Iñigo**
 **(on K3, Alt-Home won’t work either in “last documents”)**

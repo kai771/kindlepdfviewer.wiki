@@ -107,3 +107,15 @@ This is also usefull when your document is a part of a book, for example it has 
 
 - bugfix: left pg_fwd/pg_bck not working in crereader
 - featurefix: closing book that was automatically opened as the last file on Librerator start will not exit Librerator anymore. Instead, it will go back to FileChooser, to the dir the book was in.
+- bugfix: fw_up/fw_down will now not cause page turns in crereader page mode anymore
+- Fast navigation -10/+10 pages moved from Shift-fw_left/Shift-fw_right to fw_left/fw_ight, so K4NT users can use it too. Also, you can now customize number of pages skipped setting DCREREADER_FASTNAV_PAGES in defaults.lua.
+- Added DCREREADER_HEADER_ON_HOME setting to defaults.lua, to allow K4NT users to use Home to toggle creheader instead of info in crereader. However, note that unlike toggling Info on/off, toggling creheader requires complete reformating of text, and, depending on a book, can take quite a while.
+- bugfix: Alt-Home will now exit Librerator from Last Documents
+- bugfix: ScreenKB-Home will now exit Librerator from Last Documents
+- bugfix: when changing crereader font/font size/line spacing, no need to reopen document anymore in order to make some ToC entries work again
+- bugfix: cache not working properly in crereader (tnx to Houqp). Librerator will now open epub/fb2/mobi documents a lot faster, especially after the first opening.
+- added support for custom style sheets per book. Information on css used is saved per book, and the user can now select what css to use with a book.
+- use of hyphenation in crereader now selectable through defaults.lua (DCREREADER_USE_HYPHENATION option)
+- added title and authors to crereader info
+- increased number of saveable locations in FileChooser from 3 to 5 (keys Y-P). There will be a notification dialog on saving a location now. Pressing D in FileChooser will lead to documents folder.
+- bugfix: ToC in epub not showing first item (tnx to houpq)

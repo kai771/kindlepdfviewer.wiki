@@ -122,3 +122,5 @@ This is also usefull when your document is a part of a book, for example it has 
 - bugfix: ToC in epub not showing first item (tnx to houqp)
 - updated crengine to version cr3-3.1.2-27 (tnx to houqp)
 - updated k2pdfopt to version 1.6.3 (tnx to chrox)
+
+**- librerator-R2.zip released**

@@ -114,6 +114,7 @@ This is also usefull when your document is a part of a book, for example it has 
 - bugfix: ScreenKB-Home will now exit Librerator from Last Documents
 - bugfix: when changing crereader font/font size/line spacing, no need to reopen document anymore in order to make some ToC entries work again
 - bugfix: cache not working properly in crereader (tnx to Houqp). Librerator will now open epub/fb2/mobi documents a lot faster, especially after the first opening.
+- default font for crereader and creheader changed back from Droid Sans Fallback to Droid Sans, because documents load faster with Droid Sans.
 - added support for custom style sheets per book. Information on css used is saved per book, and the user can now select what css to use with a book.
 - use of hyphenation in crereader now selectable through defaults.lua (DCREREADER_USE_HYPHENATION option)
 - added title and authors to crereader info

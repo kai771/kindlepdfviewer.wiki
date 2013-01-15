@@ -109,7 +109,7 @@ This is also usefull when your document is a part of a book, for example it has 
 - featurefix: closing book that was automatically opened as the last file on Librerator start will not exit Librerator anymore. Instead, it will go back to FileChooser, to the dir the book was in.
 - bugfix: fw_up/fw_down will now not cause page turns in crereader page mode anymore
 - Fast navigation -10/+10 pages moved from Shift-fw_left/Shift-fw_right to fw_left/fw_ight, so K4NT users can use it too. Also, you can now customize number of pages skipped setting DCREREADER_FASTNAV_PAGES in defaults.lua.
-- Added DCREREADER_HEADER_ON_HOME setting to defaults.lua, to allow K4NT users to use Home to toggle creheader instead of info in crereader. However, note that unlike toggling Info on/off, toggling creheader requires complete reformating of text, and, depending on a book, can take quite a while.
+- Added DCREREADER_HEADER_ON_HOME setting to defaults.lua, to allow K4NT users to use Home to toggle creheader instead of info in crereader. However, note that unlike toggling Info on/off, toggling creheader requires complete reformating of text, and, depending on the book, can take quite a while.
 - bugfix: Alt-Home will now exit Librerator from Last Documents
 - bugfix: ScreenKB-Home will now exit Librerator from Last Documents
 - bugfix: when changing crereader font/font size/line spacing, no need to reopen document anymore in order to make some ToC entries work again

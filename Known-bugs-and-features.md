@@ -29,5 +29,5 @@ You can move cursor all the way up and press fw_press. Although I agree that Hom
 **- feature: when opening Librerator, I’d like it to open my last book**
 This is actually present in KPV, and I removed it from Librerator wanting to simplify it. It is my opinion that only a few power users would use this, and that they would know how to add this by themselves. But, just in case someone needs it, you can find instructions [here](http://www.mobileread.com/forums/showpost.php?p=2374613&postcount=49).
 
-**- bug: if you exit Librerator from a book, reading progress and other settings will not be saved**
+**- bug: if you exit Librerator from a book, reading progress and other settings will not be saved - reported by hfpop** 
 This is an annoying bug, but I don't think it's critical. As a workaround, close book first, and then exit Librerator from File Chooser. I'll fix it in the next release.

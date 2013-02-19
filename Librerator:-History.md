@@ -4,9 +4,9 @@ Before forking, I contributed a number of changes to KPV which ended up in KPV 2
 
 - _Comics mode_ (renamed to Align the viewport to top/bottom in 2012.11 and made default). In fit-to-content-width zoom mode, it always fills screen with page content, aligning the bottom of the page to the bottom of the screen, thus preventing situation when you have only 3 or so last lines of the page on top of the screen, and the rest of it blank. I also added overlap support for this mode in 2012.11. (Comics mode was first introduced in 2012.10, and overlap was not working then, since it was originally meant for reading manga. I later realized it could be useful for books too). On by default, it can be turned off by pressing “C”. Its state is saved per book.
 
-- _Right-To-Left mode_ - for reading manga and languages that are written right to left. Fully supported in 2 column mode too. Off by default, it can be turned on pressing “U”. It’s state is saved per book.
+- _Right-To-Left mode_ - for reading manga and languages that are written right to left. Fully supported in 2 column mode too. Off by default, it can be turned on pressing “U”. Its state is saved per book.
 
-- _Page/viewport mode_ - change the behaviour of page forward/page backward keys. When in viewport mode, these keys will move viewport in “smart” zoom modes - Fit-to-content-width and 2 column mode, showing you the part of the same page that was not on the screen before pressing them, and when in page mode, they will immediately display the next/previous page. Default is viewport mode, but it can be changed pressing “P”. It’s state is saved per book.
+- _Page/viewport mode_ - change the behaviour of page forward/page backward keys. When in viewport mode, these keys will move viewport in “smart” zoom modes - Fit-to-content-width and 2 column mode, showing you the part of the same page that was not on the screen before pressing them, and when in page mode, they will immediately display the next/previous page. Default is viewport mode, but it can be changed pressing “P”. Its state is saved per book.
 
 - Using _symbolic defines_ for most configurable parameters and moving them to a file defaults.lua, making changes of default configuration much easier for the user.
 

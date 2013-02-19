@@ -2,7 +2,7 @@ Librerator is a fork of KindlePDFViewer. I forked it after PR no.616 was merged,
 
 Before forking, I contributed a number of changes to KPV which ended up in KPV 2012.11. Most notable ones are:
 
-- _Comics mode_ (renamed to Align the viewport to top/bottom in 2012.11 and made default). In fit-to-content-width zoom mode, it always fills screen with page content, aligning the bottom of the page to the bottom of the screen, thus preventing situation when you have only 3 or so last lines of the page on top of the screen, and the rest of it blank. I also added overlap support for this mode in 2012.11. (Comics mode was first introduced in 2012.10, and overlap was not working then, since it was originally meant for reading manga. I later realized it could be useful for books too). On by default, it can be turned off by pressing “C”. It’s state is saved per book.
+- _Comics mode_ (renamed to Align the viewport to top/bottom in 2012.11 and made default). In fit-to-content-width zoom mode, it always fills screen with page content, aligning the bottom of the page to the bottom of the screen, thus preventing situation when you have only 3 or so last lines of the page on top of the screen, and the rest of it blank. I also added overlap support for this mode in 2012.11. (Comics mode was first introduced in 2012.10, and overlap was not working then, since it was originally meant for reading manga. I later realized it could be useful for books too). On by default, it can be turned off by pressing “C”. Its state is saved per book.
 
 - _Right-To-Left mode_ - for reading manga and languages that are written right to left. Fully supported in 2 column mode too. Off by default, it can be turned on pressing “U”. It’s state is saved per book.
 

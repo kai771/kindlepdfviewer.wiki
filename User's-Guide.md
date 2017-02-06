@@ -8,13 +8,15 @@ Librerator is a multi-format ebook reader for Kindle 2, Kindle DX, Kindle 3 and 
 - PicViewer (uses libjpeg library) - jpg/jpeg
 
 
-Instalation
------------
+Installation
+------------
 
 **K2/KDX/K3** (tested only on K3).
 - install [jailbreak](http://wiki.mobileread.com/wiki/Kindle_Hacks_Information#Jail_break_JB)
-- install [launchpad](http://wiki.mobileread.com/wiki/Kindle_Hacks_Information#Launchpad_LP) (kite should also work, but I didn’t test that)
-- download [librerator-R1.zip](http://www.mobileread.com/forums/showthread.php?t=198742) and put it on your Kindle in “customupdates” folder
+- install a launcher, one of:
+    - [launchpad](http://wiki.mobileread.com/wiki/Kindle_Hacks_Information#Launchpad_LP) (kite should also work, but I didn’t test that)
+    - [KUAL](https://www.mobileread.com/forums/showthread.php?t=203326) NOTE requires (it is not optional) [MMK](https://www.mobileread.com/forums/showthread.php?t=233932)
+- download [librerator-R2.zip](http://www.mobileread.com/forums/showthread.php?t=198742) and put it on your Kindle in “customupdates” folder
 - press Shift-Shift-I and wait about a minute.
 - press Shift-Shift-Space
 
